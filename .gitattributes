@@ -1,5 +1,5 @@
 # Git LFS tracking for files > 100 MiB (requested: no .gitignore, full project upload)
-Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.262146.bin filter=lfs diff=lfs merge=lfs -text
+Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.262146.b.index filter=lfs diff=lfs merge=lfs -text
 Library/DataStore/UDSData_103.bin filter=lfs diff=lfs merge=lfs -text
 Library/DataStore/UDSData_113.bin filter=lfs diff=lfs merge=lfs -text
 Library/ArtifactDB filter=lfs diff=lfs merge=lfs -text

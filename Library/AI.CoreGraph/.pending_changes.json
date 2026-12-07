@@ -1,0 +1,595 @@
+{
+  "version": "1.0",
+  "lastUpdate": "2026-10-17T15:58:25.991Z",
+  "totalChanges": 98,
+  "changes": [
+    {
+      "type": "imported",
+      "path": "Assets/Scenes/MainGame.unity",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:41.509Z"
+    },
+    {
+      "type": "domain_reload",
+      "path": "",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:58:25.949Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Prefabs/Customer.prefab",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.637Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Core/UIManager.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:56:46.979Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Core/CameraFollow.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.133Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_A.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.135Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeA.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.137Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshProFloatingText.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.138Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeB.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.138Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.139Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/CameraController.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.141Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMPro_InstructionOverlay.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.143Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_ExampleScript_01.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.143Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TextConsoleSimulator.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.143Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextInfoDebugTool.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.144Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Plugins/Demigiant/DOTween/DOTween.dll",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.630Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.630Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Player/PlayerController.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:05.814Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_DigitValidator.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.145Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Player/WorkerAI.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:56:46.979Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshSpawner.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.147Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Core/CashPickup.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:56:46.979Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/VertexJitter.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.152Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUnityVersion.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.640Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventHandler.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.152Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Customers/Customer.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:15.310Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/DropdownSample.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.156Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_PhoneNumberValidator.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.156Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/VertexColorCycler.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.156Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TeleType.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.156Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.157Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.646Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/SkewTextExample.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.158Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/SimpleScript.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.158Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleSprite.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.646Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Counter/CheckoutCounter.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:05.814Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Player/ItemStacker.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.162Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.162Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.648Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark04.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.164Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Counter/UnlockZone.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.165Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.166Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_UiFrameRateCounter.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.167Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Core/EconomyManager.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.169Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/ObjectSpin.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.171Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Harvesting/HarvestableBush.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:15.310Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventCheck.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.172Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics2D.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.657Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/ShaderPropAnimator.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.174Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/WarpTextExample.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.175Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.176Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUtils.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.661Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark03.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.177Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_FrameRateCounter.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.179Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Editor/GameSceneBuilder.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:05.814Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_B.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.182Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Customers/CustomerQueueManager.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:15.310Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleAudio.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.666Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Examples & Extras/Scripts/VertexZoom.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.186Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Settings",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Settings/Mobile_Renderer.asset",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Settings/DefaultVolumeProfile.asset",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Settings/PC_RPAsset.asset",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Settings/Mobile_RPAsset.asset",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Settings/SampleSceneProfile.asset",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Settings/PC_Renderer.asset",
+      "oldPath": null,
+      "timestamp": "2026-10-17T14:50:04.736Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Editor/SceneInspector.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:14:06.166Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Fence_White.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:12:17.421Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Canopy_Red.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:12:17.421Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Canopy_White.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:12:17.421Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Foliage_Dark.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:12:17.421Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/StrawHat.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:12:17.421Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Crate_Wood.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:28.576Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Resources/DOTweenSettings.asset",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:56:51.514Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/RedRose_Mat.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:05:44.667Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Prefabs/CashBundle.prefab",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:51:25.645Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Prefabs/PurpleFlowerItem.prefab",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:27.315Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Prefabs/RedRoseItem.prefab",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:27.396Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:13:06.379Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:13:06.380Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Player/ToolTrimmer.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:15.310Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Honey_Amber.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:23:38.769Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Cashier_Mat.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:28.576Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/HoneyJar_Glass.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:23:38.769Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/SpeechBubble_White.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:09.188Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Customer_Shirt_1.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:09.188Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Tree_Leaves.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:28.575Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Customer_Shirt_2.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:09.188Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Tree_Trunk.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:28.576Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Customer_Skin.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:09.188Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Customer_Shirt_3.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:09.188Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/GardenSoil.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:27.668Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Materials/Eye_Black.mat",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:40:27.668Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Harvesting/BeeBuzzOrbit.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:05.814Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Scripts/Counter/UpgradeStation.cs",
+      "oldPath": null,
+      "timestamp": "2026-10-17T15:49:05.814Z"
+    }
+  ]
+}

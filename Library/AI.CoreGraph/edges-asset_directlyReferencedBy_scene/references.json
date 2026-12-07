@@ -1,0 +1,1409 @@
+[
+  {
+    "src_id": "asset_Assets_Prefabs_RedRoseItem_prefab",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Materials_Grass_Mat_mat",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Core_UIManager_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Prefabs_CashBundle_prefab",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Materials_PathStone_Mat_mat",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_UGUI_UI_Core_Layout_CanvasScaler_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Materials_PurpleFlower_Mat_mat",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Prefabs_PurpleFlowerItem_prefab",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Materials_RedRose_Mat_mat",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Counter_UnlockZone_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_05___Style_Tags_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_06___Extra_Rich_Text_Examples_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_08___Improved_Text_Alignment_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_09___Margin_Tag_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_10___Bullets_&_Numbered_List_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_11___The_Style_Tag_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12___Link_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_13___Soft_Hyphenation_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_15___Inline_Graphics_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_16___Linked_text_overflow_mode_example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_17___Old_Computer_Terminal_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_18___ScrollRect_&_Masking_&_Layout_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_19___Masking_Texture_&_Soft_Mask_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_20___Input_Field_with_Scrollbar_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_23___Animating_Vertex_Attributes_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_25___Sunny_Days_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshProUGUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_26___Dropdown_Placeholder_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Player_PlayerController_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_01___Single_Line_TextMesh_Pro_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_02___Multi_line_TextMesh_Pro_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_03___Line_Justification_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_04___Word_Wrapping_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_05___Style_Tags_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_07___Superscript_&_Subscript_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_09___Margin_Tag_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_14___Multi_Font_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_27___Double_Pass_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TextMeshPro_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_UGUI_UI_Core_GraphicRaycaster_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_UGUI_UI_Core_GraphicRaycaster_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Materials_Player_Mat_mat",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Player_WorkerAI_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Counter_CheckoutCounter_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Materials_Cash_Mat_mat",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Core_CameraFollow_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Core_EconomyManager_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_UGUI_UI_Core_Image_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Prefabs_Customer_prefab",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Harvesting_HarvestableBush_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Materials_WoodCounter_Mat_mat",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Player_ItemStacker_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Shaders_Lit_shader",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_Scripts_Customers_CustomerQueueManager_cs",
+    "dst_id": "scene_Assets_Scenes_MainGame_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_01___Single_Line_TextMesh_Pro_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_02___Multi_line_TextMesh_Pro_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_03___Line_Justification_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_04___Word_Wrapping_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_05___Style_Tags_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_06___Extra_Rich_Text_Examples_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_07___Superscript_&_Subscript_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_08___Improved_Text_Alignment_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_09___Margin_Tag_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_10___Bullets_&_Numbered_List_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_11___The_Style_Tag_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12___Link_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_13___Soft_Hyphenation_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_14___Multi_Font_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_16___Linked_text_overflow_mode_example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_18___ScrollRect_&_Masking_&_Layout_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_19___Masking_Texture_&_Soft_Mask_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_20___Input_Field_with_Scrollbar_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_25___Sunny_Days_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_26___Dropdown_Placeholder_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_05___Style_Tags_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_06___Extra_Rich_Text_Examples_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_07___Superscript_&_Subscript_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_08___Improved_Text_Alignment_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_09___Margin_Tag_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_11___The_Style_Tag_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12___Link_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_14___Multi_Font_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Resources_Fonts_&_Materials_LiberationSans_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_16___Linked_text_overflow_mode_example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_TextInfoDebugTool_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_08___Improved_Text_Alignment_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_TextInfoDebugTool_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12___Link_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_TextInfoDebugTool_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TMP_SubMeshUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_10___Bullets_&_Numbered_List_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TMP_SubMeshUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12___Link_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TMP_SubMeshUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_15___Inline_Graphics_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TMP_SubMeshUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_18___ScrollRect_&_Masking_&_Layout_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TMP_SubMeshUI_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_25___Sunny_Days_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Sprite_Assets_DropCap_Numbers_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_10___Bullets_&_Numbered_List_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_TextSelector_B_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12___Link_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12___Link_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_27___Double_Pass_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Prefabs_Text_Popup_prefab",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12___Link_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12___Link_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_18___ScrollRect_&_Masking_&_Layout_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_27___Double_Pass_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_UGUI_EventSystem_InputModules_StandaloneInputModule_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_UGUI_EventSystem_EventSystem_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_TextEventCheck_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_TextEventHandler_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_12a___Text_Interactions_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Anton_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_14___Multi_Font_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Anton_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_15___Inline_Graphics_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Anton_SDF___Drop_Shadow_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_23___Animating_Vertex_Attributes_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Sprite_Assets_Default_Sprite_Asset_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_15___Inline_Graphics_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TeleType_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_15___Inline_Graphics_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Anton_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_15___Inline_Graphics_&_Sprites_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Anton_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_18___ScrollRect_&_Masking_&_Layout_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Anton_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_23___Animating_Vertex_Attributes_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Anton_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_25___Sunny_Days_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Textures_Text_Overflow___Linked_Text_Image_1_png",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_16___Linked_text_overflow_mode_example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Textures_Text_Overflow___Linked_Text_UI_Screenshot_png",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_16___Linked_text_overflow_mode_example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Electronic_Highway_Sign_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_17___Old_Computer_Terminal_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TextConsoleSimulator_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_17___Old_Computer_Terminal_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_UiFrameRateCounter_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_18___ScrollRect_&_Masking_&_Layout_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_LiberationSans_SDF___Soft_Mask_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_19___Masking_Texture_&_Soft_Mask_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TMP_InputField_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_20___Input_Field_with_Scrollbar_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_ChatController_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_20___Input_Field_with_Scrollbar_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_SimpleScript_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_21___Script_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_ExampleScript_01_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_22___Basic_Scripting_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_VertexColorCycler_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_23___Animating_Vertex_Attributes_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_VertexJitter_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_23___Animating_Vertex_Attributes_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF_Logo___URP_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Runtime_UniversalAdditionalCameraData_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Runtime_UniversalAdditionalCameraData_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Basic_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Runtime_UniversalAdditionalCameraData_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Runtime_UniversalAdditionalCameraData_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Materials_Ground___URP_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Roboto_Bold_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Roboto_Bold_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Roboto_Bold_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Materials_Crate___URP_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_CameraController_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_CameraController_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_CameraController_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_Benchmark_(Floating_Text)_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Roboto_Bold_SDF___URP_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_FrameRateCounter_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_FrameRateCounter_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_TMP_FrameRateCounter_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_Benchmark_(Floating_Text)_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Runtime_UniversalAdditionalLightData_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Runtime_UniversalAdditionalLightData_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Basic_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Runtime_UniversalAdditionalLightData_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Runtime_UniversalAdditionalLightData_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_ObjectSpin_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_URP_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_ObjectSpin_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_ObjectSpin_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Materials_Crate___Surface_Shader_Scene_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF_Logo_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Materials_Ground___Surface_Shader_Scene_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Materials_Ground___Surface_Shader_Scene_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_Benchmark_(Floating_Text)_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Roboto_Bold_SDF___Surface_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_24___Surface_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_WarpTextExample_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_25___Sunny_Days_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Anton_SDF___Sunny_Days_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_25___Sunny_Days_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_DropdownSample_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_26___Dropdown_Placeholder_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_ugui_Runtime_TMP_TMP_Dropdown_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_26___Dropdown_Placeholder_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Bangers_SDF___Drop_Shadow___2_Pass_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_27___Double_Pass_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_Sky_and_Fog_Volume_Profile_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Unity_SDF___HDRP_LIT___Outline_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Unity_SDF_asset",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Roboto_Bold_SDF___HDRP_Unlit_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_Volume_Volume_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_Volume_Volume_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_Volume_Volume_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Resources_Fonts_&_Materials_Unity_SDF___HDRP_LIT___Bloom_mat",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_28___HDRP_Shader_Example_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Assets_TextMesh_Pro_Examples_&_Extras_Scripts_Benchmark02_cs",
+    "dst_id": "scene_Assets_TextMesh_Pro_Examples_&_Extras_Scenes_Benchmark_(Floating_Text)_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_LightingData_asset",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_Ground_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_Ground_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_RenderPipelineResources_Mesh_BackgroundMesh_fbx",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_Emissive_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_Black_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_Black_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_GlobalVolumeProfile_asset",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_Lighting_ProbeVolume_ProbeVolumePerSceneData_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_RenderPipelineResources_Mesh_SamplesFixture_fbx",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_Camera_FreeCamera_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_Camera_FreeCamera_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_RenderPipelineResources_Mesh_SamplesSpotlightModel_fbx",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_RenderPipelineResources_Mesh_SamplesFloorSpotlight_fbx",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_Metal_Black_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_Gold_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_Gold_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_RenderPipelineResources_Mesh_UnityMaterialBall_fbx",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_RenderPipelineResources_Mesh_UnityMaterialBall_fbx",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_White_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Materials_White_mat",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_Lighting_ProbeVolume_ProbeVolume_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Indoors_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_core_Runtime_Lighting_ProbeVolume_ProbeVolume_cs",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_LightingData_asset",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  },
+  {
+    "src_id": "asset_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_GlobalVolumeProfile_asset",
+    "dst_id": "scene_Packages_com_unity_render_pipelines_universal_Editor_SceneTemplates_Standard_unity",
+    "relation_type": "directlyReferencedBy",
+    "src_type": "asset",
+    "dst_type": "scene"
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "id": "assetType_GameObject",
+    "type": "assetType",
+    "name": "GameObject",
+    "description": "GameObject assets (prefabs or scene objects)",
+    "asset_count": 19
+  },
+  {
+    "id": "assetType_Material",
+    "type": "assetType",
+    "name": "Material",
+    "description": "Material assets that define surface properties for rendering",
+    "asset_count": 54
+  },
+  {
+    "id": "assetType_MonoScript",
+    "type": "assetType",
+    "name": "MonoScript",
+    "description": "C# script files that contain game logic, components, and behaviors",
+    "asset_count": 8289
+  },
+  {
+    "id": "assetType_Shader",
+    "type": "assetType",
+    "name": "Shader",
+    "description": "Shader code files that define rendering behavior",
+    "asset_count": 251
+  },
+  {
+    "id": "assetType_TMP_FontAsset",
+    "type": "assetType",
+    "name": "TMP_FontAsset",
+    "description": "Assets of type TMP_FontAsset",
+    "asset_count": 8
+  },
+  {
+    "id": "assetType_TMP_SpriteAsset",
+    "type": "assetType",
+    "name": "TMP_SpriteAsset",
+    "description": "Assets of type TMP_SpriteAsset",
+    "asset_count": 2
+  },
+  {
+    "id": "assetType_Texture2D",
+    "type": "assetType",
+    "name": "Texture2D",
+    "description": "2D texture image files used for materials, sprites, and UI",
+    "asset_count": 2889
+  },
+  {
+    "id": "assetType_VolumeProfile",
+    "type": "assetType",
+    "name": "VolumeProfile",
+    "description": "Assets of type VolumeProfile",
+    "asset_count": 5
+  },
+  {
+    "id": "assetType_LightingDataAsset",
+    "type": "assetType",
+    "name": "LightingDataAsset",
+    "description": "Assets of type LightingDataAsset",
+    "asset_count": 2
+  },
+  {
+    "id": "assetType_DefaultAsset",
+    "type": "assetType",
+    "name": "DefaultAsset",
+    "description": "Assets of type DefaultAsset",
+    "asset_count": 1847
+  },
+  {
+    "id": "assetType_TextAsset",
+    "type": "assetType",
+    "name": "TextAsset",
+    "description": "Text and arbitrary data files",
+    "asset_count": 235
+  },
+  {
+    "id": "assetType_DOTweenSettings",
+    "type": "assetType",
+    "name": "DOTweenSettings",
+    "description": "Assets of type DOTweenSettings",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_SceneAsset",
+    "type": "assetType",
+    "name": "SceneAsset",
+    "description": "Assets of type SceneAsset",
+    "asset_count": 35
+  },
+  {
+    "id": "assetType_Font",
+    "type": "assetType",
+    "name": "Font",
+    "description": "Font assets for text rendering",
+    "asset_count": 23
+  },
+  {
+    "id": "assetType_TMP_ColorGradient",
+    "type": "assetType",
+    "name": "TMP_ColorGradient",
+    "description": "Assets of type TMP_ColorGradient",
+    "asset_count": 4
+  },
+  {
+    "id": "assetType_TMP_StyleSheet",
+    "type": "assetType",
+    "name": "TMP_StyleSheet",
+    "description": "Assets of type TMP_StyleSheet",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_TMP_Settings",
+    "type": "assetType",
+    "name": "TMP_Settings",
+    "description": "Assets of type TMP_Settings",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_ShaderInclude",
+    "type": "assetType",
+    "name": "ShaderInclude",
+    "description": "Assets of type ShaderInclude",
+    "asset_count": 454
+  },
+  {
+    "id": "assetType_ComputeShader",
+    "type": "assetType",
+    "name": "ComputeShader",
+    "description": "Compute shader assets for GPU computation",
+    "asset_count": 122
+  },
+  {
+    "id": "assetType_PanelSettings",
+    "type": "assetType",
+    "name": "PanelSettings",
+    "description": "UIToolkit PanelSettings configuration assets",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_VisualTreeAsset",
+    "type": "assetType",
+    "name": "VisualTreeAsset",
+    "description": "UI XML files (UXML) for UIToolkit UI definitions",
+    "asset_count": 427
+  },
+  {
+    "id": "assetType_StyleSheet",
+    "type": "assetType",
+    "name": "StyleSheet",
+    "description": "UI StyleSheet files (USS) for UIToolkit styling",
+    "asset_count": 432
+  },
+  {
+    "id": "assetType_Mesh",
+    "type": "assetType",
+    "name": "Mesh",
+    "description": "3D model files (FBX, OBJ, etc.) containing geometry data",
+    "asset_count": 2
+  },
+  {
+    "id": "assetType_UniversalRenderPipelineGlobalSettings",
+    "type": "assetType",
+    "name": "UniversalRenderPipelineGlobalSettings",
+    "description": "Assets of type UniversalRenderPipelineGlobalSettings",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_AssemblyDefinitionAsset",
+    "type": "assetType",
+    "name": "AssemblyDefinitionAsset",
+    "description": "Assets of type AssemblyDefinitionAsset",
+    "asset_count": 146
+  },
+  {
+    "id": "assetType_PackageManifest",
+    "type": "assetType",
+    "name": "PackageManifest",
+    "description": "Assets of type PackageManifest",
+    "asset_count": 25
+  },
+  {
+    "id": "assetType_EmojiDatabase",
+    "type": "assetType",
+    "name": "EmojiDatabase",
+    "description": "Assets of type EmojiDatabase",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_ShaderVariantCollection",
+    "type": "assetType",
+    "name": "ShaderVariantCollection",
+    "description": "Assets of type ShaderVariantCollection",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_TextMateGrammarAsset",
+    "type": "assetType",
+    "name": "TextMateGrammarAsset",
+    "description": "Assets of type TextMateGrammarAsset",
+    "asset_count": 6
+  },
+  {
+    "id": "assetType_TextMateThemeAsset",
+    "type": "assetType",
+    "name": "TextMateThemeAsset",
+    "description": "Assets of type TextMateThemeAsset",
+    "asset_count": 2
+  },
+  {
+    "id": "assetType_ThemeStyleSheet",
+    "type": "assetType",
+    "name": "ThemeStyleSheet",
+    "description": "Theme files (TSS) for UIToolkit theming",
+    "asset_count": 16
+  },
+  {
+    "id": "assetType_NavGraphViewAsset",
+    "type": "assetType",
+    "name": "NavGraphViewAsset",
+    "description": "Assets of type NavGraphViewAsset",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_VectorImage",
+    "type": "assetType",
+    "name": "VectorImage",
+    "description": "Assets of type VectorImage",
+    "asset_count": 7
+  },
+  {
+    "id": "assetType_AudioClip",
+    "type": "assetType",
+    "name": "AudioClip",
+    "description": "Audio files (WAV, MP3, OGG) used for sound effects and music",
+    "asset_count": 22
+  },
+  {
+    "id": "assetType_AssemblyDefinitionReferenceAsset",
+    "type": "assetType",
+    "name": "AssemblyDefinitionReferenceAsset",
+    "description": "Assets of type AssemblyDefinitionReferenceAsset",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_InputActionAsset",
+    "type": "assetType",
+    "name": "InputActionAsset",
+    "description": "Assets of type InputActionAsset",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_LensFlareDataSRP",
+    "type": "assetType",
+    "name": "LensFlareDataSRP",
+    "description": "Assets of type LensFlareDataSRP",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_AppUISettings",
+    "type": "assetType",
+    "name": "AppUISettings",
+    "description": "Assets of type AppUISettings",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_ShaderGraphHeatmapValues",
+    "type": "assetType",
+    "name": "ShaderGraphHeatmapValues",
+    "description": "Assets of type ShaderGraphHeatmapValues",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_SubGraphAsset",
+    "type": "assetType",
+    "name": "SubGraphAsset",
+    "description": "Assets of type SubGraphAsset",
+    "asset_count": 43
+  },
+  {
+    "id": "assetType_SceneTemplateAsset",
+    "type": "assetType",
+    "name": "SceneTemplateAsset",
+    "description": "Assets of type SceneTemplateAsset",
+    "asset_count": 3
+  },
+  {
+    "id": "assetType_ProbeVolumeBakingSet",
+    "type": "assetType",
+    "name": "ProbeVolumeBakingSet",
+    "description": "Assets of type ProbeVolumeBakingSet",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_Cubemap",
+    "type": "assetType",
+    "name": "Cubemap",
+    "description": "Assets of type Cubemap",
+    "asset_count": 2
+  },
+  {
+    "id": "assetType_PostProcessData",
+    "type": "assetType",
+    "name": "PostProcessData",
+    "description": "Assets of type PostProcessData",
+    "asset_count": 3
+  },
+  {
+    "id": "assetType_UniversalRendererData",
+    "type": "assetType",
+    "name": "UniversalRendererData",
+    "description": "Assets of type UniversalRendererData",
+    "asset_count": 1
+  },
+  {
+    "id": "assetType_UniversalRenderPipelineAsset",
+    "type": "assetType",
+    "name": "UniversalRenderPipelineAsset",
+    "description": "Assets of type UniversalRenderPipelineAsset",
+    "asset_count": 1
+  }
+]
