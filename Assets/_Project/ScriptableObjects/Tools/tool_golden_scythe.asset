@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763e2d331bff8844a8698890ce3702f8, type: 3}
+  m_Name: tool_golden_scythe
+  m_EditorClassIdentifier: Assembly-CSharp::GardenArcade.Data.ToolDefinitionSO
+  toolId: tool_golden_scythe
+  tier: 3
+  orderIndex: 3
+  toolName: "Usta Alt\u0131n T\u0131rpan\u0131"
+  toolDescription: "Saf alt\u0131ndan d\xF6v\xFClm\xFC\u015F efsanevi t\u0131rpan. Geni\u015F bi\xE7me alan\u0131 ve sat\u0131\u015F bonusu."
+  toolIcon: {fileID: 0}
+  unlockCost: 180
+  cutRadius: 3.4
+  swingSpeed: 0.065
+  harvestPower: 2
+  damageMultiplier: 2
+  bonusCashMultiplier: 1.8
+  modelPrefab: {fileID: 4853709312152693081, guid: 110f0cd86c269b94daf7b03f5a2d9b49, type: 3}
+  handOffsetPosition: {x: 0.018, y: 0.085, z: 0.012}
+  handOffsetRotation: {x: 175, y: 15, z: -20}
+  handScale: {x: 1, y: 1, z: 1}
+  bladeGlowColor: {r: 1, g: 1, b: 1, a: 1}
+  slashVFXPrefab: {fileID: 0}
+  slashSfx: {fileID: 0}

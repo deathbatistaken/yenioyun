@@ -1,0 +1,1200 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 7132)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 30272)
+VBCSCompiler prewarm took 19.60 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.6f1 (d20c9ac777da) revision 13765786'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-recep" at "2026-10-18T09:40:36.682452Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'tr' Physical Memory: 16309 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-10-18T09:40:36Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 45236, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_3.22.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              e80366d3907146a287ad0567648263d0
+  Correlation Id:          75a8171e9ce7142a1716c84d9f558b76
+  External correlation Id: 6164071742476451450
+  Machine Id:              NRhCGD4/SODTbfN6B4uzeN55MMI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-recep" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-recep-notifications" at "2026-10-18T09:40:36.7200318Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968306299617-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+c:\Users\recep\Desktop\yenioyun
+-executeMethod
+GardenArcade.Editor.AssetIntegrationPipeline.ProcessAllAssets
+-logFile
+Editor_AssetPipeline.log
+Successfully changed project path to: c:\Users\recep\Desktop\yenioyun
+C:/Users/recep/Desktop/yenioyun
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [35920]  Target information:
+
+Player connection [35920]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 3362163634 [EditorId] 3362163634 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-BL3M1JP) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [35920]  * "[IP] 192.168.1.61 [Port] 55504 [Flags] 2 [Guid] 3362163634 [EditorId] 3362163634 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-BL3M1JP) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [35920] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [35920] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-43940" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: ef40a128ae7739726233ab4582792265
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/recep/Desktop/yenioyunUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.6f1 (d20c9ac777da)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/recep/Desktop/yenioyun/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        AMD Radeon RX 6700 XT (ID=0x73df)
+    Vendor:          ATI
+    VRAM:            12243 MB
+    App VRAM Budget: 11475 MB
+    Driver:          32.0.21045.5002
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56940
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004833 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.759 seconds
+Domain Reload Profiling: 1425ms
+	BeginReloadAssembly (173ms)
+		CreateAndSetChildDomain (6ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (98ms)
+	LoadAllAssembliesAndSetupDomain (369ms)
+		LoadAssemblies (161ms)
+		TypeCache.Refresh (244ms)
+			TypeCache.ScanAssembly (229ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (760ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (113ms)
+			ProcessInitializeOnLoadAttributes (141ms)
+			ProcessInitializeOnLoadMethodAttributes (272ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 31 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.40 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ide.rider@e4950c6d131b)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.searcher@4.9.5 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.render-pipelines.universal@9b1eb8be54e0)
+    com.unity.textmeshpro@5.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.textmeshpro@5861d0377263)
+    com.unity.ugui@2.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ugui@0b1771797efc)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.render-pipelines.core@e18bd88df4e3)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.shadergraph@0de771837e0e)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.test-framework@1.8.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.test-framework.performance@54c5bd86aedb)
+[Package Manager] com.unity.textmeshpro is deprecated: This package is no longer supported. TextMeshPro functionalities are now included in the com.unity.ugui package. To continue using them, consider adding it to your project dependencies.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 2.25 ms, found 3 plugins.
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/recep/Desktop/yenioyun
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s882ms
+[638/812    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[804/812    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\WorkerAI.cs(155,114): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Player\WorkerAI.cs(155,43): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\_Project\Scripts\UI\ShopPanelUI.cs(299,99): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\_Project\Scripts\UI\ShopPanelUI.cs(299,42): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\_Project\Scripts\World\ShopWorldInteractable.cs(14,40): warning CS0414: The field 'ShopWorldInteractable.maxInteractDistance' is assigned but its value is never used
+[805/812    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 152 defines and 312 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[806/812    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[807/812    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[808/812    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\_Project\Scripts\Editor\PlayModeHotfixVerifier.cs(99,111): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\_Project\Scripts\Editor\PlayModeHotfixVerifier.cs(99,40): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\_Project\Scripts\Editor\PlayModeHotfixVerifier.cs(118,98): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\_Project\Scripts\Editor\PlayModeHotfixVerifier.cs(118,34): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[809/812    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 150 defines and 359 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[810/812    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[811/812    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.84 seconds), 9 items updated, 812 evaluated
+Assets\Scripts\Player\WorkerAI.cs(155,114): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Player\WorkerAI.cs(155,43): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\_Project\Scripts\UI\ShopPanelUI.cs(299,99): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\_Project\Scripts\UI\ShopPanelUI.cs(299,42): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\_Project\Scripts\World\ShopWorldInteractable.cs(14,40): warning CS0414: The field 'ShopWorldInteractable.maxInteractDistance' is assigned but its value is never used
+Assets\_Project\Scripts\Editor\PlayModeHotfixVerifier.cs(99,111): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\_Project\Scripts\Editor\PlayModeHotfixVerifier.cs(99,40): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\_Project\Scripts\Editor\PlayModeHotfixVerifier.cs(118,98): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\_Project\Scripts\Editor\PlayModeHotfixVerifier.cs(118,34): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+AssetDatabase: script compilation time: 2.706912s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.82 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Automation] OnDomainLoaded triggered.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AutomatedAutomationRunner:OnDomainLoaded () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:22)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+(Filename: Assets/Scripts/Editor/AutomatedAutomationRunner.cs Line: 22)
+
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.206 seconds
+Domain Reload Profiling: 2722ms
+	BeginReloadAssembly (410ms)
+		DisableScriptedObjects (34ms)
+		CreateAndSetChildDomain (158ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (987ms)
+		LoadAssemblies (532ms)
+		TypeCache.Refresh (195ms)
+			TypeCache.ScanAssembly (180ms)
+		AnalyzeDomain (66ms)
+			BuildScriptInfoCaches (55ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1207ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (151ms)
+			ProcessInitializeOnLoadAttributes (316ms)
+			ProcessInitializeOnLoadMethodAttributes (104ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (38ms)
+Starting new worker id: 0 with log in C:/Users/recep/Desktop/yenioyun/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=a5e1a99fbc1da9c42b9f7df9d2556ad4): Total: 6.610 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1789 ms
+		Asset DB Callback time: managed=231 ms, native=209 ms
+		Scripting: domain reloads=1, domain reload time=1599 ms, compile time=2710 ms, other=70 ms
+		Project Asset Count: scripts=1144, non-scripts=3464
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 21.349ms
+	ApplyChangesToAssetFolders: 0.675ms
+	Scan: 133.071ms
+	Collect global state as custom dependencies: 23.208ms
+	OnSourceAssetsModified: 0.627ms
+	CategorizeScriptCompilationAssets: 24.713ms
+	ProcessAssetsWithTransientArtifactChanges: 86.295ms
+	CategorizeAssets: 83.553ms
+	CompileScripts: 2709.852ms
+	ImportOutOfDateAssets: 1237.980ms (1218.129ms without children)
+		ReloadNativeAssets: 0.066ms
+		UnloadImportedAssets: 3.375ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.396ms
+		ImportSchedulerStart: 15.008ms
+	PostProcessAllAssets: 416.578ms
+		VCAutoAddAssetPostprocess 183.618ms
+		XRBuildSystem.XRAssetImported 1.171ms
+		PostProcessCallbackCreateDeferredMaterials 0.076ms
+		MonoPostProcessAllAssets: 230.849ms
+			AssetPostprocessor.OnPostprocessAllAssets 128.087ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 23.687ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 22.300ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 12.897ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.957ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.851ms
+			AssetChangedListener.OnPostprocessAllAssets 2.404ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.246ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.192ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.618ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.199ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.168ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.144ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.855ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.699ms
+			UtilityWindowPostProcessor.OnPostprocessAllAssets 0.670ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.617ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.592ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.517ms
+			PostProcessor.OnPostprocessAllAssets 0.464ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.455ms
+			AssetEvents.OnPostprocessAllAssets 0.445ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.394ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.387ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.366ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.283ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.250ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.222ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.221ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.197ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.168ms
+			SyncVS.PostprocessSyncProject 0.168ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.162ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.145ms
+	PostAssetChangesProfiler: 5.363ms
+	UnloadStreamsBegin: 2.113ms
+	PersistCurrentRevisions: 0.161ms
+	GenerateScriptTypeHashes: 2.394ms
+	GenerateScriptTypeSerializationHashes: 4.526ms
+	Untracked: 1828.014ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 8.658ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-yenioyun
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4722 unused Assets / (6.8 MB). Loaded Objects now: 5761.
+Memory consumption went from 389.3 MB to 382.5 MB.
+Total: 12.912100 ms (FindLiveObjects: 0.504000 ms CreateObjectMapping: 0.295900 ms MarkObjects: 7.644500 ms  DeleteObjects: 4.276600 ms)
+
+[AssetPipeline] Yeni asset ve materyal işleme süreci başlatıldı...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:18)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 18)
+
+Importing 'GUID: cf5009649a92b9b408abf330712c4a22 - Path: Assets/_Project/Art/Meshes/Environment/Field/textures/Tranchée_champ_normal.png' with importer (TextureImporter)
+Imported 'GUID: cf5009649a92b9b408abf330712c4a22' -> (Import Result ID: '3589f8bba00c747ac3aecc9d17b8256c') in 0.295 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c86666394772050c063096314ee33316 DependenciesID=8d0ddbf6247a517e4e3769d34d10ce19 StaticDependenciesID=67b911895602df4836756adc71c095f6 
+
+Asset Pipeline Refresh (id=9d4ce57286e875247a0d3aeed8ea8626): Total: 0.465 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=448 ms
+		Asset DB Callback time: managed=8 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1144, non-scripts=3464
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 8
+	ApplyChangesToAssetFolders: 0.150ms
+	Scan: 37.269ms
+	Collect global state as custom dependencies: 1.317ms
+	OnSourceAssetsModified: 0.753ms
+	ProcessAssetsWithTransientArtifactChanges: 0.128ms
+	CategorizeAssets: 70.693ms
+	ImportOutOfDateAssets: 297.595ms (0.178ms without children)
+		ImportManagerImport: 296.647ms (1.338ms without children)
+		UnloadImportedAssets: 0.138ms
+		ReloadImportedAssets: 0.164ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.427ms
+		ImportSchedulerStart: 0.150ms
+	PostProcessAllAssets: 9.741ms
+		XRBuildSystem.XRAssetImported 3.088ms
+		MonoPostProcessAllAssets: 6.509ms
+			AssetPostprocessor.OnPostprocessAllAssets 3.142ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.778ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.852ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.198ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.124ms
+			SyncVS.PostprocessSyncProject 0.055ms
+	PostAssetChangesProfiler: 2.963ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.294ms
+	UnloadStreamsBegin: 0.098ms
+	PersistCurrentRevisions: 0.198ms
+	Untracked: 17.112ms
+
+Importing 'GUID: 72b3835f2785f384b9f694a39de93e40 - Path: Assets/_Project/Art/Meshes/Environment/Gravel Road/textures/GravelMacro_normal.jpg' with importer (TextureImporter)
+Imported 'GUID: 72b3835f2785f384b9f694a39de93e40' -> (Import Result ID: 'd4c0c897d811ff9efaac002f543d5bfa') in 0.081 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f5198068843d6befe21e5664bcbc584c DependenciesID=059f7e730d064ff262e38c313e268749 StaticDependenciesID=64dbaa7006c88b588792872a28a1c686 
+Refreshing native plugins compatible for Editor in 2.41 ms, found 3 plugins.
+Asset Pipeline Refresh (id=8c0238656cc6a5346b0fed126a2db85d): Total: 0.150 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 73a1927f4fb4be948947ecd8ef8e5361 - Path: Assets/_Project/Art/Meshes/Tools/textures/lambert2_Normal_DirectX.tga.png' with importer (TextureImporter)
+Imported 'GUID: 73a1927f4fb4be948947ecd8ef8e5361' -> (Import Result ID: '947a2bf6fdc1b40e6cfccca6b7cfa2fc') in 0.088 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=15da716f3a44eae28391a8c4afd18d2e DependenciesID=893187fe88fc94c0f6aed4118f394cc7 StaticDependenciesID=095c6866e8bcaf8d9ffb6ddab5de537d 
+Asset Pipeline Refresh (id=2de082e1b23dc5d49873c3ca7542a62b): Total: 0.147 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 38be04b7d04be494fb2dee9b86c4c18a - Path: Assets/_Project/Art/Meshes/Characters/Farmers/textures/2_Peasant_Normal.png' with importer (TextureImporter)
+Worker ready: AssetImportWorkerHW0 0
+Imported 'GUID: 38be04b7d04be494fb2dee9b86c4c18a' -> (Import Result ID: 'c2156734ff58094c64ee221cb76a6edd') in 0.934 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bc8ffe17dd5bb5e58ebce35318f61245 DependenciesID=ee060b85bc1828e2b97fe08cf5bd7dd7 StaticDependenciesID=e6daaa284f8fc4abbed62102fdf7531b 
+Refreshing native plugins compatible for Editor in 2.84 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=792b858b19baaee46bbb071f19b3ccd9): Total: 1.013 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=1, local cache=1, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1003 ms
+		Asset DB Callback time: managed=1 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1144, non-scripts=3464
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 8
+	ApplyChangesToAssetFolders: 0.097ms
+	Scan: 22.361ms
+	Collect global state as custom dependencies: 0.870ms
+	OnSourceAssetsModified: 0.064ms
+	ProcessAssetsWithTransientArtifactChanges: 0.098ms
+	CategorizeAssets: 35.480ms
+	ImportOutOfDateAssets: 937.697ms (0.346ms without children)
+		ImportManagerImport: 936.043ms (0.834ms without children)
+		UnloadImportedAssets: 0.336ms
+		ReloadImportedAssets: 0.276ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.774ms
+		ImportSchedulerStart: 0.156ms
+	PostProcessAllAssets: 5.234ms
+		XRBuildSystem.XRAssetImported 0.947ms
+		MonoPostProcessAllAssets: 1.038ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.250ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.108ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.090ms
+			SyncVS.PostprocessSyncProject 0.068ms
+	PostAssetChangesProfiler: 3.688ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.201ms
+	PersistCurrentRevisions: 0.263ms
+	Untracked: 6.437ms
+
+Importing 'GUID: 476bc3f24fdd353499f61010653a58df - Path: Assets/_Project/Art/Meshes/Characters/Farmers/textures/23_Peasant_Normal.png' with importer (TextureImporter)
+Imported 'GUID: 476bc3f24fdd353499f61010653a58df' -> (Import Result ID: 'bdf8c73e5970b42eacfc992b5c4abcc3') in 0.838 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90a29dec71997eea0a66cf8689297f1c DependenciesID=6b7aec0133a0c51b10442de046bc0de8 StaticDependenciesID=81fccbae0817cf53d103eeb1d42818d6 
+Refreshing native plugins compatible for Editor in 2.02 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=923c28f0a4600224db796be7242b9226): Total: 0.944 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=1, local cache=1, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=938 ms
+		Asset DB Callback time: managed=1 ms, native=3 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1144, non-scripts=3464
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 8
+	ApplyChangesToAssetFolders: 0.116ms
+	Scan: 32.880ms
+	Collect global state as custom dependencies: 1.358ms
+	OnSourceAssetsModified: 0.078ms
+	ProcessAssetsWithTransientArtifactChanges: 0.197ms
+	CategorizeAssets: 53.335ms
+	ImportOutOfDateAssets: 841.149ms (0.211ms without children)
+		ImportManagerImport: 839.405ms (0.480ms without children)
+		UnloadImportedAssets: 0.359ms
+		ReloadImportedAssets: 0.418ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.895ms
+		ImportSchedulerStart: 0.232ms
+	PostProcessAllAssets: 1.996ms
+		XRBuildSystem.XRAssetImported 0.698ms
+		MonoPostProcessAllAssets: 1.028ms
+			AssetChangedListener.OnPostprocessAllAssets 0.223ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.190ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.089ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.075ms
+			SyncVS.PostprocessSyncProject 0.070ms
+	PostAssetChangesProfiler: 2.467ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.326ms
+	UnloadStreamsBegin: 0.099ms
+	PersistCurrentRevisions: 0.190ms
+	Untracked: 9.410ms
+
+Importing 'GUID: ecacb6a47f4226d47b24aa43e18e5e2c - Path: Assets/_Project/Art/Meshes/Characters/Farmers/textures/2_accessories_Normal.png' with importer (TextureImporter)
+Imported 'GUID: ecacb6a47f4226d47b24aa43e18e5e2c' -> (Import Result ID: '9d037f77baf1765744e35923f3b6dfa0') in 0.822 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cddf08ea248591a7f0754c96ae74a4fb DependenciesID=b35f7211529cc8f786e44f8cca28a53c StaticDependenciesID=e69ac6882b096a949c35e3217a94eaac 
+
+Asset Pipeline Refresh (id=f091fff90351b164fa2b06fe8576468f): Total: 0.889 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=1, local cache=1, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=885 ms
+		Asset DB Callback time: managed=1 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1144, non-scripts=3464
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 8
+	ApplyChangesToAssetFolders: 0.084ms
+	Scan: 24.527ms
+	Collect global state as custom dependencies: 0.834ms
+	OnSourceAssetsModified: 0.065ms
+	ProcessAssetsWithTransientArtifactChanges: 0.117ms
+	CategorizeAssets: 28.344ms
+	ImportOutOfDateAssets: 825.210ms (0.170ms without children)
+		ImportManagerImport: 823.863ms (0.550ms without children)
+		UnloadImportedAssets: 0.213ms
+		ReloadImportedAssets: 0.488ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.717ms
+		ImportSchedulerStart: 0.210ms
+	PostProcessAllAssets: 1.787ms
+		XRBuildSystem.XRAssetImported 0.715ms
+		MonoPostProcessAllAssets: 0.762ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.177ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.088ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.072ms
+			SyncVS.PostprocessSyncProject 0.053ms
+	PostAssetChangesProfiler: 2.148ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.166ms
+	PersistCurrentRevisions: 0.177ms
+	Untracked: 5.883ms
+
+Importing 'GUID: d1833eed5a62ae94d88b67f6c23858a8 - Path: Assets/_Project/Art/Meshes/Characters/Farmers/textures/23d_Peasant_farm_acs_Normal.png' with importer (TextureImporter)
+Imported 'GUID: d1833eed5a62ae94d88b67f6c23858a8' -> (Import Result ID: 'ca18c1deecaf407882c2dab783a027e5') in 0.895 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=909acbbea7f377cf4c6784192f2273c4 DependenciesID=b1ac81a9086085770ea2f9bd5cbb0a6a StaticDependenciesID=2c8f734c611d615d494df5a767743d27 
+
+Asset Pipeline Refresh (id=12f8975f24f65b74f9f222bdbce918b0): Total: 0.958 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=1, local cache=1, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=953 ms
+		Asset DB Callback time: managed=1 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1144, non-scripts=3464
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 8
+	ApplyChangesToAssetFolders: 0.101ms
+	Scan: 22.850ms
+	Collect global state as custom dependencies: 0.918ms
+	OnSourceAssetsModified: 0.058ms
+	ProcessAssetsWithTransientArtifactChanges: 0.080ms
+	CategorizeAssets: 26.049ms
+	ImportOutOfDateAssets: 897.430ms (0.179ms without children)
+		ImportManagerImport: 896.187ms (0.474ms without children)
+		UnloadImportedAssets: 0.274ms
+		ReloadImportedAssets: 0.403ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.571ms
+		ImportSchedulerStart: 0.177ms
+	PostProcessAllAssets: 1.731ms
+		XRBuildSystem.XRAssetImported 0.677ms
+		MonoPostProcessAllAssets: 0.789ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.184ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.090ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.070ms
+			SyncVS.PostprocessSyncProject 0.055ms
+	PostAssetChangesProfiler: 2.292ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.156ms
+	PersistCurrentRevisions: 0.169ms
+	Untracked: 6.149ms
+
+Importing 'GUID: ef2b5b55add4c3844950d77ef6f139c6 - Path: Assets/_Project/Art/Meshes/Characters/Farmers/textures/23_Tool_box_Normal.png' with importer (TextureImporter)
+Imported 'GUID: ef2b5b55add4c3844950d77ef6f139c6' -> (Import Result ID: '6d17b59fefe0156636d0fceba8724983') in 0.798 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=32f58b646a75bf0e7471e86ec992943e DependenciesID=e0c3a300ce2e0dda067779d9c0a8aa38 StaticDependenciesID=9e973db3ac1459a00a5ae64c9df09758 
+
+Asset Pipeline Refresh (id=58aeb59720101f949b84ae2c376fe8ec): Total: 0.864 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=1, local cache=1, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=860 ms
+		Asset DB Callback time: managed=0 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1144, non-scripts=3464
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 8
+	ApplyChangesToAssetFolders: 0.089ms
+	Scan: 24.974ms
+	Collect global state as custom dependencies: 0.987ms
+	OnSourceAssetsModified: 0.054ms
+	ProcessAssetsWithTransientArtifactChanges: 0.066ms
+	CategorizeAssets: 27.678ms
+	ImportOutOfDateAssets: 800.532ms (0.159ms without children)
+		ImportManagerImport: 799.334ms (0.492ms without children)
+		UnloadImportedAssets: 0.334ms
+		ReloadImportedAssets: 0.476ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.477ms
+		ImportSchedulerStart: 0.191ms
+	PostProcessAllAssets: 1.597ms
+		XRBuildSystem.XRAssetImported 0.673ms
+		MonoPostProcessAllAssets: 0.700ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.166ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.083ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.065ms
+			SyncVS.PostprocessSyncProject 0.051ms
+	PostAssetChangesProfiler: 2.178ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.172ms
+	PersistCurrentRevisions: 0.161ms
+	Untracked: 5.646ms
+
+Importing 'GUID: 5bfb07bfaa4e0c84491035a1892844a7 - Path: Assets/_Project/Art/Meshes/Environment/Textures/platano-trunk_N.jpg' with importer (TextureImporter)
+Imported 'GUID: 5bfb07bfaa4e0c84491035a1892844a7' -> (Import Result ID: '29c4a9afd6dd7614b7510682c0e56ad6') in 0.151 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78e1e917d10fcdbb5bf2da46bdb467e8 DependenciesID=288ed7260a6e1dc830fcd6152407024a StaticDependenciesID=50dd80446ce583c8c8e3fe1ac330d740 
+Asset Pipeline Refresh (id=3ce32520abbf1894585f002ea77b40aa): Total: 0.209 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a1d96c450acaf484a8c6eece62cd97d7 - Path: Assets/_Project/Art/Meshes/Environment/Textures/treetop-platano_N.jpg' with importer (TextureImporter)
+Imported 'GUID: a1d96c450acaf484a8c6eece62cd97d7' -> (Import Result ID: '8931b9bf0a3c5a2ce221b494cad28bf9') in 0.192 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e23b07030939f82a7304602196e9c14d DependenciesID=6b2693845d3b2f8efb05f45bd55d35af StaticDependenciesID=1b018e2c7529f68ca3bfc13f99494c07 
+Asset Pipeline Refresh (id=509770d093256284dbce605e8783dbee): Total: 0.254 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3073a6cdc06d95547bf8ba61436cc100 - Path: Assets/_Project/Art/Meshes/Environment/Textures/leafs-platano_N.jpg' with importer (TextureImporter)
+Imported 'GUID: 3073a6cdc06d95547bf8ba61436cc100' -> (Import Result ID: '7f47aff9db4ad4c3b87375ee0b3f70a8') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a68dcd273df6808b46bb0fd35466ee64 DependenciesID=4cb23bda091d8ab27a0e6ef3d0af5c1d StaticDependenciesID=5a76e9bf0265a92ef7918d9d9faddd30 
+Asset Pipeline Refresh (id=73253c78d5be5b240b4d874a924b22b7): Total: 0.098 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8012b7e082c468d4d8e7c99307b1443e - Path: Assets/_Project/Art/Materials/M_Dirt_Tranchee_Champ.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 8012b7e082c468d4d8e7c99307b1443e' -> (Import Result ID: '6a2ee38af42a9cc3e8447562fcb62529') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=44d5d651cfe24f322a8d51fcaf033ee7 DependenciesID=152e908da4be69d125b8485062548dac StaticDependenciesID=53d4279c71361e4de2d0928794d83892 
+Refreshing native plugins compatible for Editor in 2.11 ms, found 3 plugins.
+Asset Pipeline Refresh (id=28692bd0efba217478defc0d786ce532): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 60f0375ea2dfc5a41be3fe9f793c07bc - Path: Assets/_Project/Art/Materials/M_GravelRoad.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 60f0375ea2dfc5a41be3fe9f793c07bc' -> (Import Result ID: 'c8ac0995f1c6304f4fc528de0bef2917') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=59919aa42f12ed48d0880fa0f6b2d86a DependenciesID=2ca844c4b5254e14a3107f53a981ccc6 StaticDependenciesID=bf5157e68b580d928b5c2402d3443526 
+Asset Pipeline Refresh (id=1346f9de5789aeb4e9ddd0801e50cfa4): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e114e38f4d8554648a7da1e91de8431b - Path: Assets/_Project/Art/Materials/M_FenceWood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e114e38f4d8554648a7da1e91de8431b' -> (Import Result ID: 'c25ef8cc3bc524abab8e42b8ba3282c5') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6027c858cc49fd968591aadeb40c5d00 DependenciesID=6ffdd978cc84ce25a4d7441aadf30a41 StaticDependenciesID=2f4f1427d69f3fcc529b7c66b92966fa 
+Asset Pipeline Refresh (id=f7cfdb3ae2e4939469f4b8eb4ea25105): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1a948860291505d41bb7dc8e7fbbf96a - Path: Assets/_Project/Art/Materials/M_TownKit_Palette.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1a948860291505d41bb7dc8e7fbbf96a' -> (Import Result ID: '96b3b0b5bc42beac0996a6eb4adcc673') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0ed955fad51ffdabaa21677a29c7aeda DependenciesID=7b2f3494eb2edb512d9dc8bc6a31a026 StaticDependenciesID=7e21491674073cc7a1e4001ddb037f48 
+Refreshing native plugins compatible for Editor in 2.06 ms, found 3 plugins.
+Asset Pipeline Refresh (id=a18a3a6857117324c97bbddc690ec3ae): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4e8bcbfbcec7d3b4b97cc7d3b2d1a125 - Path: Assets/_Project/Art/Materials/M_Tool_Spade.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4e8bcbfbcec7d3b4b97cc7d3b2d1a125' -> (Import Result ID: '35a0b357ab6d01989a2841b7cb1c7a23') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6a751a61ce63c3bdaa7b0e2d083aa449 DependenciesID=527356c00e5b9254ef8d86e12df6373f StaticDependenciesID=64586a5ca1ea7cedcde49a4acf3f89e0 
+Asset Pipeline Refresh (id=a46feb7b736b5c24998cc2e08c5c6b59): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6f75a476ee12a914e92f47eedb984e12 - Path: Assets/_Project/Art/Materials/M_Tool_Axe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6f75a476ee12a914e92f47eedb984e12' -> (Import Result ID: '3ef445816dca46b1e68c5e058835ad03') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5c8f164d126371a60de6476c9b3ce90f DependenciesID=d4775cc716a288f0b1cfa9f6d6268f71 StaticDependenciesID=9c8be20d004634c7d28c5a8674d49f72 
+Asset Pipeline Refresh (id=3af7cc0f01f7e204e91955bff4c091a3): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 46ba2559c8fdc084b85ba775dddd838a - Path: Assets/_Project/Art/Materials/M_Spiderman.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 46ba2559c8fdc084b85ba775dddd838a' -> (Import Result ID: 'e8606aca9bf7ea44efdc36ab96fe1105') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3dab435a4a9c1fd48703329622e5ac4e DependenciesID=59e961d5f66aaed4ab4ec53756307da1 StaticDependenciesID=9e4399eb994f40b8f8562944ec6d2cd0 
+Asset Pipeline Refresh (id=4212842b5a430bd4ab16223158b9ce79): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 5b153d3a9e9952640a1bdedc1a1ccdbd - Path: Assets/_Project/Art/Materials/M_Peasant_1.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 5b153d3a9e9952640a1bdedc1a1ccdbd' -> (Import Result ID: '6409833fb1a071dcc8fd8d86886740af') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9876a29a63dae73f4478526745fe7c19 DependenciesID=945606c58e3d086d69cb9dad99897fd4 StaticDependenciesID=e2ae3d57f38adc94d7f41c81dd365323 
+Asset Pipeline Refresh (id=d3f6f2df136173a42957e540262e33bf): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: db313d90abe52e140a1fd0c6bc0df9f6 - Path: Assets/_Project/Art/Materials/M_Peasant_2.mat' with importer (NativeFormatImporter)
+Imported 'GUID: db313d90abe52e140a1fd0c6bc0df9f6' -> (Import Result ID: '81eeddba97d4e79998d43fa55b8a2f96') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=63ecb62e4a54d39cc7e9e2c43dab31f0 DependenciesID=3c000658ebcfe27b738a620a5a244651 StaticDependenciesID=bb04e7a7b210d551831e078e563902f6 
+Asset Pipeline Refresh (id=c9827c5f31042ba468795fd8f2100f58): Total: 0.049 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f29adcdbd027a6944ad0a63cec4d2212 - Path: Assets/_Project/Art/Materials/M_Peasant_Accessories.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f29adcdbd027a6944ad0a63cec4d2212' -> (Import Result ID: '414c5288983f7aefdf574a8f7867a189') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6158eaf703f740f082f999362a21f247 DependenciesID=8195bbf7d207970cc323b57e7f69d319 StaticDependenciesID=c3285cec392684970ea517ca2179e0ed 
+Asset Pipeline Refresh (id=7cd17e946b9eb5745a8cf2b0305a7cc9): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: cfcd2d1cf9b7d894083aafebb3bc6e12 - Path: Assets/_Project/Art/Materials/M_Peasant_FarmAcs.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cfcd2d1cf9b7d894083aafebb3bc6e12' -> (Import Result ID: '219e0960b16c342c74623ca801bf1f75') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f05c3678585339c2b2702ecbd9b750be DependenciesID=4e15112715b52a8298a1963079da2fbc StaticDependenciesID=4eef4cb75a339b59079e5dc8e220730a 
+Asset Pipeline Refresh (id=c21d7d8152e85324da180330aca9727b): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 18ae28323135f2443a5b962d4ba44369 - Path: Assets/_Project/Art/Materials/M_Platano_Trunk.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 18ae28323135f2443a5b962d4ba44369' -> (Import Result ID: '05539a5ca7c59907ecd0d74390921a13') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1d893158776a561ccbef2b9ac18f7433 DependenciesID=33ce04c6384c409403834d6d439ae37c StaticDependenciesID=bd0c0f6f1de7d19da85f45bfdc696200 
+Asset Pipeline Refresh (id=9647860ec34f9ff4da95822213022476): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 161e8c1e1f95a14409765abac2a23c01 - Path: Assets/_Project/Art/Materials/M_Platano_Leafs.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 161e8c1e1f95a14409765abac2a23c01' -> (Import Result ID: '78e455f45f65d0123ffca6355478eaf6') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=20a034a26d6898546e8058d76c8a0d57 DependenciesID=8784f2d8099520b788a0305a968a0bf9 StaticDependenciesID=7d82d9fd5f7962406b2dbcbb467023a5 
+Asset Pipeline Refresh (id=dad59bdcc1385e4498e1832b8a00800f): Total: 0.051 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c587ff9af0e03b74ca6a929f3abf32fc - Path: Assets/_Project/Art/Materials/M_HandPaintedPlants.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c587ff9af0e03b74ca6a929f3abf32fc' -> (Import Result ID: '881a9f6f071d924b361dc0ee29d368cc') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=70649f9cb7c70d6ed7dd5e5f667cae36 DependenciesID=4bf7f8ac44040116cadca0b3fe60a921 StaticDependenciesID=87aa7110abb3546e71c13d7d9cbaefc0 
+Asset Pipeline Refresh (id=985d93f44bb05974085ed1d5bd88affd): Total: 0.049 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 053abd15f1d242b45838234426e5c0e5 - Path: Assets/_Project/Art/Meshes/Environment/Field/source/Dirt_tranchee_champ.fbx' with importer (FBXImporter)
+Imported 'GUID: 053abd15f1d242b45838234426e5c0e5' -> (Import Result ID: '39c5b426138675ac2e96ce2f4985c7bb') in 0.562 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16149641707ca70648564372f80d0c2d DependenciesID=931851a8b76cd8b46f2ee16660ce30dd StaticDependenciesID=9bef7fbbf3c444f57757a63363dea579 
+
+Asset Pipeline Refresh (id=b4735f7b48cac14488eeedbe0312cc91): Total: 0.621 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=6 ms, native=611 ms
+		Asset DB Callback time: managed=0 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1144, non-scripts=3478
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 8
+	ApplyChangesToAssetFolders: 0.070ms
+	Scan: 20.848ms
+	Collect global state as custom dependencies: 0.883ms
+	ProcessAssetsWithTransientArtifactChanges: 0.072ms
+	CategorizeAssets: 25.969ms
+	ImportOutOfDateAssets: 564.094ms (0.221ms without children)
+		ImportManagerImport: 562.912ms (0.489ms without children)
+		UnloadImportedAssets: 0.270ms
+		ReloadImportedAssets: 0.179ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.483ms
+		ImportSchedulerStart: 0.157ms
+	PostProcessAllAssets: 1.523ms
+		XRBuildSystem.XRAssetImported 0.724ms
+		MonoPostProcessAllAssets: 0.609ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.102ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.065ms
+			SyncVS.PostprocessSyncProject 0.059ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.051ms
+	PostAssetChangesProfiler: 2.033ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.140ms
+	PersistCurrentRevisions: 0.199ms
+	Untracked: 5.415ms
+
+Importing 'GUID: 08a35e55c9ce576449aa88e8dddd2b1e - Path: Assets/_Project/Art/Meshes/Environment/Gravel Road/source/MaterialScene(Det4).fbx' with importer (FBXImporter)
+d3d12: upload buffer was too small for the requested resource! Size: 16777216. Requested: 24911712.
+Imported 'GUID: 08a35e55c9ce576449aa88e8dddd2b1e' -> (Import Result ID: '515eb57d90e5492f0d2d14943882546d') in 1.726 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1748d899135e3f8fd3201a417e31c447 DependenciesID=f79299b209fb40a091d24d8921b506c6 StaticDependenciesID=6f05efbfb1a1ef06325ede5b043bb2c9 
+Refreshing native plugins compatible for Editor in 2.28 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=515a1c063e168cd4795436e78632f650): Total: 1.790 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=13 ms, native=1772 ms
+		Asset DB Callback time: managed=0 ms, native=3 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1144, non-scripts=3478
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 8
+	ApplyChangesToAssetFolders: 0.086ms
+	Scan: 21.099ms
+	Collect global state as custom dependencies: 0.711ms
+	ProcessAssetsWithTransientArtifactChanges: 0.068ms
+	CategorizeAssets: 28.260ms
+	ImportOutOfDateAssets: 1729.779ms (0.168ms without children)
+		ImportManagerImport: 1728.706ms (0.655ms without children)
+			UpdateCategorizedAssets: 0.059ms
+		UnloadImportedAssets: 0.195ms
+		ReloadImportedAssets: 0.274ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.494ms
+		ImportSchedulerStart: 0.169ms
+	PostProcessAllAssets: 1.676ms
+		XRBuildSystem.XRAssetImported 0.696ms
+		MonoPostProcessAllAssets: 0.768ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.161ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.110ms
+			SyncVS.PostprocessSyncProject 0.064ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.054ms
+	PostAssetChangesProfiler: 2.425ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.159ms
+	PersistCurrentRevisions: 0.199ms
+	Untracked: 5.485ms
+
+Importing 'GUID: 1e41dfc56c7efe14fa80defa4bedb917 - Path: Assets/_Project/Art/Meshes/Tools/source/Spade3.fbx' with importer (FBXImporter)
+Imported 'GUID: 1e41dfc56c7efe14fa80defa4bedb917' -> (Import Result ID: '0af9c55bd579414bca4586cfb417fa1d') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d48707859ec87cdf0a85843ca19b6d7 DependenciesID=b637dbcc3c55495b0056a1fc30b4475b StaticDependenciesID=c081af73719131147426e409275eb901 
+Refreshing native plugins compatible for Editor in 2.16 ms, found 3 plugins.
+Asset Pipeline Refresh (id=d58ee3dac07f42543b4129d3b037b05b): Total: 0.089 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a914c3c83bdfbb94eaf750b4ca3fdf29 - Path: Assets/_Project/Art/Meshes/Characters/Farmers/source/Farmers.fbx' with importer (FBXImporter)
+Identifier uniqueness violation: 'Name:Body, Type:Mesh'. Multiple Objects with the same name/type are generated by this Importer. There is no guarantee that subsequent imports of this asset will properly re-link to these targets.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+Identifier uniqueness violation: 'Name:Ice, Type:Mesh'. Multiple Objects with the same name/type are generated by this Importer. There is no guarantee that subsequent imports of this asset will properly re-link to these targets.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+Identifier uniqueness violation: 'Name:Brovi, Type:Mesh'. Multiple Objects with the same name/type are generated by this Importer. There is no guarantee that subsequent imports of this asset will properly re-link to these targets.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+Identifier uniqueness violation: 'Name:verevka, Type:Mesh'. Multiple Objects with the same name/type are generated by this Importer. There is no guarantee that subsequent imports of this asset will properly re-link to these targets.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+Identifier uniqueness violation: 'Name:Body, Type:Mesh'. Multiple Objects with the same name/type are generated by this Importer. There is no guarantee that subsequent imports of this asset will properly re-link to these targets.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+Identifier uniqueness violation: 'Name:Ice, Type:Mesh'. Multiple Objects with the same name/type are generated by this Importer. There is no guarantee that subsequent imports of this asset will properly re-link to these targets.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+Identifier uniqueness violation: 'Name:Brovi, Type:Mesh'. Multiple Objects with the same name/type are generated by this Importer. There is no guarantee that subsequent imports of this asset will properly re-link to these targets.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+Identifier uniqueness violation: 'Name:verevka, Type:Mesh'. Multiple Objects with the same name/type are generated by this Importer. There is no guarantee that subsequent imports of this asset will properly re-link to these targets.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+Keyframe reduction: Ratio: 100.000000%;
+Imported 'GUID: a914c3c83bdfbb94eaf750b4ca3fdf29' -> (Import Result ID: 'a76ba25b85d5aa2a5ac6cc955c9eb806') in 0.211 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6752c50eaa1d6d1daa33e3df1c0e0862 DependenciesID=5b38e892b5dfad898f603947dd945de1 StaticDependenciesID=a0b61ed691a5fd54308887bd7fb0e2ad 
+Asset Pipeline Refresh (id=c1d219e36f77a00478f6ca649b85e1a4): Total: 0.273 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 41fbd46a8bff89a49b8447b8b67746b3 - Path: Assets/_Project/Art/Meshes/Environment/source/Hand painted plants.fbx' with importer (FBXImporter)
+Imported 'GUID: 41fbd46a8bff89a49b8447b8b67746b3' -> (Import Result ID: '287476d494b55926fe70a8cbd5a5e57f') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e30244769095fda4863d14431fdad436 DependenciesID=f139bac8c691d5c38a0630cfa0169bec StaticDependenciesID=b48296aeb2be592a1074ceec997c1b1b 
+Refreshing native plugins compatible for Editor in 2.03 ms, found 3 plugins.
+Asset Pipeline Refresh (id=62d2a8cf828419540aba7cfe66e8df65): Total: 0.090 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 36668abaccec6fe47b1f5eecc47f15c2 - Path: Assets/_Project/Art/Meshes/Environment/source/Platano-Tree.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 1.652892%;
+A polygon of Mesh 'Platano-Tree' in Assets/_Project/Art/Meshes/Environment/source/Platano-Tree.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+A polygon of Mesh 'Platano-Tree' in Assets/_Project/Art/Meshes/Environment/source/Platano-Tree.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+A polygon of Mesh 'Platano-Tree' in Assets/_Project/Art/Meshes/Environment/source/Platano-Tree.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+A polygon of Mesh 'Platano-Tree' in Assets/_Project/Art/Meshes/Environment/source/Platano-Tree.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+A polygon of Mesh 'Platano-Tree' in Assets/_Project/Art/Meshes/Environment/source/Platano-Tree.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+A polygon of Mesh 'Platano-Tree' in Assets/_Project/Art/Meshes/Environment/source/Platano-Tree.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+A polygon of Mesh 'Platano-Tree' in Assets/_Project/Art/Meshes/Environment/source/Platano-Tree.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+A polygon of Mesh 'Platano-Tree' in Assets/_Project/Art/Meshes/Environment/source/Platano-Tree.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+GardenArcade.Editor.AssetIntegrationPipeline:ConfigureModelImportSettings () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:247)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+
+[Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs line 247]
+
+Imported 'GUID: 36668abaccec6fe47b1f5eecc47f15c2' -> (Import Result ID: '7956c69f62b8e7ded01a310c0f703b00') in 0.279 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=604d9916e6eb57da7d0ca2a4b989f084 DependenciesID=e4c62a368ed6c871279c81c9d1966bf6 StaticDependenciesID=86e199c9cc35c0a4e5b9d04bf347c53e 
+
+Asset Pipeline Refresh (id=d1a7d21055ffe6840a04588b3c1aa74b): Total: 0.340 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=331 ms
+		Asset DB Callback time: managed=0 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1144, non-scripts=3478
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.082ms
+	Scan: 23.318ms
+	Collect global state as custom dependencies: 0.730ms
+	ProcessAssetsWithTransientArtifactChanges: 0.068ms
+	CategorizeAssets: 24.753ms
+	ImportOutOfDateAssets: 281.818ms (0.169ms without children)
+		ImportManagerImport: 280.479ms (0.405ms without children)
+			UpdateCategorizedAssets: 0.053ms
+		ReloadNativeAssets: 0.062ms
+		UnloadImportedAssets: 0.311ms
+		ReloadImportedAssets: 0.210ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.583ms
+		ImportSchedulerStart: 0.209ms
+	PostProcessAllAssets: 1.387ms
+		XRBuildSystem.XRAssetImported 0.640ms
+		MonoPostProcessAllAssets: 0.563ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.090ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.065ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.054ms
+			SyncVS.PostprocessSyncProject 0.054ms
+	PostAssetChangesProfiler: 1.839ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.255ms
+	PersistCurrentRevisions: 0.185ms
+	Untracked: 5.143ms
+
+[ModelDetails] Dirt_tranchee_champ.fbx -> Size: (1.00, 0.03, 1.00), Renderers (1): [Dirt_tranchee_champ, ]
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:284)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 284)
+
+[ModelDetails] Model bulunamadı: Assets/_Project/Art/Meshes/Environment/Fence/source/50f7e78d766a48e7a7ccd63fce6aad20.fbx
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:288)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 288)
+
+[ModelDetails] MaterialScene(Det4).fbx -> Size: (2.00, 2.00, 14.01), Renderers (3): [Cube, Plane, Sphere, ]
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:284)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 284)
+
+[ModelDetails] Spade3.fbx -> Size: (4.20, 22.20, 1.34), Renderers (2): [Handle, Spade, ]
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:284)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 284)
+
+[ModelDetails] Fish1.obj -> Size: (0.30, 0.06, 0.79), Renderers (1): [default, ]
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:284)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 284)
+
+[ModelDetails] Farmers.fbx -> Size: (4.84, 1.98, 0.69), Renderers (23): [Body, Brovi, Farm_basket_LP, hat_farm_LP, Ice, Rake_LP, verevka, AXE_toporishe, Bag_LP, Body, Brovi, Hair, Hat_LP, Ice, verevka, Body, Brovi, face_hair, Hat_workman_LP, Ice, Object001, Object004, verevka, ]
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:284)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 284)
+
+[ModelDetails] Model bulunamadı: Assets/_Project/Art/Meshes/Characters/source/spider man 3d modle.glb
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:288)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 288)
+
+[ModelDetails] maincharacter.fbx -> Size: (1.00, 2.25, 0.97), Renderers (8): [Ch17_Body, Ch17_Boots, Ch17_Eyelashes, Ch17_Hair, Ch17_Helmet, Ch17_Pants, Ch17_Shirt, Ch17_Vest, ]
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:284)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 284)
+
+[ModelDetails] Platano-Tree.fbx -> Size: (3.52, 6.46, 3.65), Renderers (1): [Platano-Tree, ]
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:284)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 284)
+
+[ModelDetails] Hand painted plants.fbx -> Size: (11.30, 1.63, 2.92), Renderers (6): [Envrionment_Bush_Fern_001, Envrionment_Bush_Fern_002, Envrionment_Bush_Pointy_001, Envrionment_Bush_Pointy_002, Envrionment_Bush_twig_001, Envrionment_Bush_twig_002, ]
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:InspectModelBounds () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:284)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:24)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 284)
+
+Importing 'GUID: 60f0375ea2dfc5a41be3fe9f793c07bc - Path: Assets/_Project/Art/Materials/M_GravelRoad.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 60f0375ea2dfc5a41be3fe9f793c07bc' -> (Import Result ID: '3e7dd2dc73a35198949d84a0a8dcf6ef') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=59919aa42f12ed48d0880fa0f6b2d86a DependenciesID=2c2132008d52203d29bbaa2c93ad7639 StaticDependenciesID=54f9545b5474c0ad0d18bff5fd6e6954 
+Importing 'GUID: 8012b7e082c468d4d8e7c99307b1443e - Path: Assets/_Project/Art/Materials/M_Dirt_Tranchee_Champ.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 8012b7e082c468d4d8e7c99307b1443e' -> (Import Result ID: '1e3ce4f79e05421087d9a81b9cd1e1e8') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=44d5d651cfe24f322a8d51fcaf033ee7 DependenciesID=46f533f2a61c2736b9119f825870db64 StaticDependenciesID=e06cdc1060bfa4ba5508c7834e8e9372 
+Importing 'GUID: e114e38f4d8554648a7da1e91de8431b - Path: Assets/_Project/Art/Materials/M_FenceWood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e114e38f4d8554648a7da1e91de8431b' -> (Import Result ID: 'cdfd82636aa7ad230808e3c9a514433e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6027c858cc49fd968591aadeb40c5d00 DependenciesID=7056faaa3643a3938f31da5a74bf5ad4 StaticDependenciesID=edc754a41c43a670ce27eb272881e158 
+Importing 'GUID: f29adcdbd027a6944ad0a63cec4d2212 - Path: Assets/_Project/Art/Materials/M_Peasant_Accessories.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f29adcdbd027a6944ad0a63cec4d2212' -> (Import Result ID: 'bc98c62813256ea24ba245e35d9b0fe5') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6158eaf703f740f082f999362a21f247 DependenciesID=cb6e24f3c0a88d76682b89294650987b StaticDependenciesID=9746ef0109072f1eb80799a165814da9 
+Importing 'GUID: c587ff9af0e03b74ca6a929f3abf32fc - Path: Assets/_Project/Art/Materials/M_HandPaintedPlants.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c587ff9af0e03b74ca6a929f3abf32fc' -> (Import Result ID: '5a3acc02669c6428d7189437be7d80f6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=70649f9cb7c70d6ed7dd5e5f667cae36 DependenciesID=6072086ed923ff1dadf43ffb05d8f563 StaticDependenciesID=beb45b2001b40bc23d702256931a141a 
+Importing 'GUID: 161e8c1e1f95a14409765abac2a23c01 - Path: Assets/_Project/Art/Materials/M_Platano_Leafs.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 161e8c1e1f95a14409765abac2a23c01' -> (Import Result ID: '3d1cb0fe6ded3d00ecd3c850639fbb74') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=20a034a26d6898546e8058d76c8a0d57 DependenciesID=07a4659d80657369ee774fa27a6082ed StaticDependenciesID=7f02fb35e0a1d46dd987a8f1c6802dcb 
+Importing 'GUID: 46ba2559c8fdc084b85ba775dddd838a - Path: Assets/_Project/Art/Materials/M_Spiderman.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 46ba2559c8fdc084b85ba775dddd838a' -> (Import Result ID: '18e97075f2d4ef38b79c3e0450d6b07a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3dab435a4a9c1fd48703329622e5ac4e DependenciesID=e53d8121e51be2f2e76c62869f89cbaf StaticDependenciesID=a9856fda26e2a32c640d8c6bbf1b0a54 
+Importing 'GUID: 18ae28323135f2443a5b962d4ba44369 - Path: Assets/_Project/Art/Materials/M_Platano_Trunk.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 18ae28323135f2443a5b962d4ba44369' -> (Import Result ID: '395e88b858ca95c2259388c305aac6d6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1d893158776a561ccbef2b9ac18f7433 DependenciesID=1aca9b2f8140bd3d8aeaf485556fc591 StaticDependenciesID=b31bcb3d4c0a042a8977d5dd42220aff 
+Importing 'GUID: 1a948860291505d41bb7dc8e7fbbf96a - Path: Assets/_Project/Art/Materials/M_TownKit_Palette.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1a948860291505d41bb7dc8e7fbbf96a' -> (Import Result ID: 'd1546c350e54274b15b18eae8edf9495') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0ed955fad51ffdabaa21677a29c7aeda DependenciesID=d7d017162d3c6396cd974f3a93447715 StaticDependenciesID=54c33fe1e2def5c498cb972185c9317d 
+Importing 'GUID: 5b153d3a9e9952640a1bdedc1a1ccdbd - Path: Assets/_Project/Art/Materials/M_Peasant_1.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 5b153d3a9e9952640a1bdedc1a1ccdbd' -> (Import Result ID: '21d04842d97f23dc8ea2d3a89c12ba1a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9876a29a63dae73f4478526745fe7c19 DependenciesID=62df6cfd64a00a74e961e5eefe7386da StaticDependenciesID=abc93851d59952d3b50ce75299a8ae29 
+Importing 'GUID: db313d90abe52e140a1fd0c6bc0df9f6 - Path: Assets/_Project/Art/Materials/M_Peasant_2.mat' with importer (NativeFormatImporter)
+Imported 'GUID: db313d90abe52e140a1fd0c6bc0df9f6' -> (Import Result ID: '46d06e6ac85d21712d6f82e9ee4946af') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=63ecb62e4a54d39cc7e9e2c43dab31f0 DependenciesID=8bb10c47eccef275f3517fc54642f932 StaticDependenciesID=02f806d6fe99bb9f8994c8f83b160ea9 
+Importing 'GUID: 4e8bcbfbcec7d3b4b97cc7d3b2d1a125 - Path: Assets/_Project/Art/Materials/M_Tool_Spade.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4e8bcbfbcec7d3b4b97cc7d3b2d1a125' -> (Import Result ID: '38e0fc6e9413254fee4b600aa4e9dc3e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6a751a61ce63c3bdaa7b0e2d083aa449 DependenciesID=3b772409252f5d129e7aadaa8d987ab3 StaticDependenciesID=12cdfeaad05a74b87b08d94eff7598e5 
+Importing 'GUID: 6f75a476ee12a914e92f47eedb984e12 - Path: Assets/_Project/Art/Materials/M_Tool_Axe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6f75a476ee12a914e92f47eedb984e12' -> (Import Result ID: '57ffa5d848f8969bcf1f37d10d5fcc04') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5c8f164d126371a60de6476c9b3ce90f DependenciesID=7bc56902b9bbfa38bb21d7f8279ff071 StaticDependenciesID=a73416976044b492911ed86d2d0c0e07 
+Importing 'GUID: cfcd2d1cf9b7d894083aafebb3bc6e12 - Path: Assets/_Project/Art/Materials/M_Peasant_FarmAcs.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cfcd2d1cf9b7d894083aafebb3bc6e12' -> (Import Result ID: '6dbb209cb2a9dfc069bfa74875d67a46') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f05c3678585339c2b2702ecbd9b750be DependenciesID=4efee91689c631e71e4899a5e7a00a65 StaticDependenciesID=f75e8fd0f811820416ad0499cb028f79 
+Asset Pipeline Refresh (id=2094d434a6cfc954a8ee4e932c371662): Total: 0.082 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=d5ac701a8cc0bf24dbe12a5381f4d65c): Total: 0.017 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[AssetPipeline] Tüm materyaller ve import ayarları başarıyla yapılandırıldı.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:28)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 28)
+
+[Licensing::Client] Successfully resolved entitlement details
+Batchmode quit successfully invoked - shutting down!
+Clearing [LiberationSans SDF - Fallback] dynamic font asset data.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TMPro.EditorEventCallbacks/<>c:<InitializeFontAssetResourceChangeCallBacks>b__0_0 () (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Editor/TMP/TMP_EditorResourceManager.cs:36)
+UnityEditor.EditorApplication:Internal_EditorApplicationQuit ()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@0b1771797efc/Editor/TMP/TMP_EditorResourceManager.cs Line: 36)
+
+Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: '632ff03ccef77c9d91eec1e76bcf57f7') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=15c8c079d336d28f621b2cb41a27d1c5 DependenciesID=9e1712e1a89c24953b2e2522391c8636 StaticDependenciesID=f4b9ea77a87a231e44986e0077d3f57a 
+Asset Pipeline Refresh (id=2dfa34d377ad4c74bbd3540081c2eb48): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-recep-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-recep channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000002974, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000081D0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002974, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000081D0, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3692
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

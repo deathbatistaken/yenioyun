@@ -1,0 +1,11 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 5004)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 13764)
+VBCSCompiler prewarm took 31.16 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.6f1 (d20c9ac777da) revision 13765786'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'tr' Physical Memory: 16309 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-25T20:02:35Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-recep" at "2026-11-25T20:02:35.9691986Z"

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763e2d331bff8844a8698890ce3702f8, type: 3}
+  m_Name: tool_spade
+  m_EditorClassIdentifier: Assembly-CSharp::GardenArcade.Data.ToolDefinitionSO
+  toolId: tool_spade
+  tier: 1
+  orderIndex: 1
+  toolName: "Bah\xE7\u0131van K\xFCre\u011Fi"
+  toolDescription: "\xC7elik u\xE7lu geni\u015F k\xFCrek. Hasat h\u0131z\u0131n\u0131 ve menzilini art\u0131r\u0131r (+25% H\u0131z)."
+  toolIcon: {fileID: 0}
+  unlockCost: 40
+  cutRadius: 2.6
+  swingSpeed: 0.095
+  harvestPower: 1
+  damageMultiplier: 1
+  bonusCashMultiplier: 1.25
+  modelPrefab: {fileID: 4248741182012912140, guid: 9c9ee67fe4b52bf4381297dfca9e4201, type: 3}
+  handOffsetPosition: {x: 0.015, y: 0.075, z: 0.01}
+  handOffsetRotation: {x: 180, y: 15, z: -20}
+  handScale: {x: 0.045, y: 0.045, z: 0.045}
+  bladeGlowColor: {r: 1, g: 1, b: 1, a: 1}
+  slashVFXPrefab: {fileID: 0}
+  slashSfx: {fileID: 0}

@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37695cb91fcce284689ef65f31d42c2b, type: 3}
+  m_Name: EconomyConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GardenArcade.Data.EconomyConfigSO
+  statRules:
+  - statType: 0
+    displayName: OYUNCU HIZI
+    unitSuffix: m/s
+    formulaType: 2
+    maxLevel: 50
+    baseCost: 250
+    costGrowthRate: 1.135
+    significantDigits: 3
+    baseValue: 6.5
+    stepOrRate: 1
+    maxBonus: 6
+    decayTau: 16
+    incomeSensitivity: 0.3
+  - statType: 3
+    displayName: "SIRT KAPAS\u0130TES\u0130"
+    unitSuffix: 
+    formulaType: 0
+    maxLevel: 50
+    baseCost: 265
+    costGrowthRate: 1.137
+    significantDigits: 3
+    baseValue: 35
+    stepOrRate: 4
+    maxBonus: 5
+    decayTau: 16
+    incomeSensitivity: 0.25
+  - statType: 1
+    displayName: "TIRPAN MENZ\u0130L\u0130"
+    unitSuffix: m
+    formulaType: 2
+    maxLevel: 50
+    baseCost: 280
+    costGrowthRate: 1.138
+    significantDigits: 3
+    baseValue: 0
+    stepOrRate: 1
+    maxBonus: 3.2
+    decayTau: 18
+    incomeSensitivity: 0.22
+  - statType: 4
+    displayName: "YARDIMCI \u0130\u015E\xC7\u0130 HIZI"
+    unitSuffix: m/s
+    formulaType: 1
+    maxLevel: 50
+    baseCost: 295
+    costGrowthRate: 1.138
+    significantDigits: 3
+    baseValue: 4.5
+    stepOrRate: 0.05
+    maxBonus: 5
+    decayTau: 16
+    incomeSensitivity: 0.28
+  - statType: 5
+    displayName: "\u0130\u015E\xC7\u0130 KAPAS\u0130TES\u0130"
+    unitSuffix: 
+    formulaType: 0
+    maxLevel: 50
+    baseCost: 300
+    costGrowthRate: 1.137
+    significantDigits: 3
+    baseValue: 8
+    stepOrRate: 2
+    maxBonus: 5
+    decayTau: 16
+    incomeSensitivity: 0.24
+  - statType: 6
+    displayName: "SATI\u015E \xC7ARPANI"
+    unitSuffix: x
+    formulaType: 1
+    maxLevel: 50
+    baseCost: 315
+    costGrowthRate: 1.137
+    significantDigits: 3
+    baseValue: 1
+    stepOrRate: 0.06
+    maxBonus: 5
+    decayTau: 16
+    incomeSensitivity: 0.35
+  cropPrices:
+  - cropType: 0
+    unitPrice: 15
+  - cropType: 2
+    unitPrice: 25
+  - cropType: 1
+    unitPrice: 40
+  - cropType: 3
+    unitPrice: 60
+  - cropType: 4
+    unitPrice: 85
+  baseActiveIncomePerSec: 11.2
+  earlyIncomeGrowthPerLevel: 1.042
+  midIncomeGrowthPerLevel: 1.055
+  lateIncomeGrowthPerLevel: 1.118
+  earlyMaxLevel: 10
+  midMaxLevel: 25
+  easyTargetMultiplier: 0.6
+  normalTargetMultiplier: 1
+  hardTargetMultiplier: 1.5
+  easyRewardMultiplier: 1.2
+  normalRewardMultiplier: 1.5
+  hardRewardMultiplier: 2
+  minQuestRewardToUpgradeRatio: 0.3
+  maxQuestRewardToUpgradeRatio: 1
+  earlyMinSec: 20
+  earlyMaxSec: 60
+  midMinSec: 60
+  midMaxSec: 180
+  lateMinSec: 180
+  lateMaxSec: 360

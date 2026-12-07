@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a45abfe2d674324aae48040ddaaa1dc, type: 3}
+  m_Name: VisualPrefabSet
+  m_EditorClassIdentifier: Assembly-CSharp::GardenArcade.Data.VisualPrefabSetSO
+  playerPrefab: {fileID: 3839665797707439358, guid: 9cbd0d98c5f0ff54d85b718cdc38021f, type: 3}
+  customerPrefab: {fileID: 408361444025937767, guid: 2775c755b711b004ca995171c6194f9a, type: 3}
+  workerAssistantPrefab: {fileID: 3839665797707439358, guid: 92b77b7048c777143a628929964f06b9, type: 3}
+  workerSpecialistPrefab: {fileID: 3839665797707439358, guid: 11977877454db5342baa764ebf413bd4, type: 3}
+  bushPurpleFlower: {fileID: 3722865125569537010, guid: 77bcf8745e0a2d84e8a38de6b1f5497c, type: 3}
+  bushRedRose: {fileID: 1030271974646090518, guid: d255098fdc8259f47a5d52f8a2a2ddd7, type: 3}
+  bushSunflower: {fileID: 4358945497223761713, guid: 659b51c285f354d46a9ade1892bf4d1d, type: 3}
+  bushStrawberry: {fileID: 1921302955606680905, guid: 20dcc0739b1473749bdfcca22af1ee55, type: 3}
+  beehiveStation: {fileID: 6447204206502148074, guid: d1bc1ea68f9d07a4ab134c11a5f88124, type: 3}
+  itemPurpleFlower: {fileID: 2552742146251890522, guid: a31bdc26ff088354b950ed9f9bf864ff, type: 3}
+  itemRedRose: {fileID: 1156466051363897333, guid: 85121bf1cd3c44f47afbac931dbc4170, type: 3}
+  itemSunflower: {fileID: 5049825790275974586, guid: 234ff47b7a1ec9c47a2fab22175efe6e, type: 3}
+  itemStrawberry: {fileID: 721296639393082534, guid: 84398593095a19247b4313f59782207f, type: 3}
+  itemHoneyJar: {fileID: 2036515113470901175, guid: ea24e263b3456294497f6e069835fec6, type: 3}
+  cashBundlePrefab: {fileID: 0}
+  checkoutCounterPrefab: {fileID: 5344594791361168438, guid: c5e0ba9e82cd1d149a5b8284f765cb9d, type: 3}
+  goldenFountainPrefab: {fileID: 7962062611283650224, guid: b615b90a9b98f3946ab4916b7507c66d, type: 3}
+  sprinklerSystemPrefab: {fileID: 0}
+  unlockZonePrefab: {fileID: 0}
+  upgradeStationPrefab: {fileID: 0}
+  stonePathwayTilePrefab: {fileID: 6316688073167619551, guid: c17e25cf2e759a74f86d74c6388549c8, type: 3}
+  picketFencePrefab: {fileID: 5392998561715466583, guid: 530678fb431ef80419ec58f16de32172, type: 3}
+  archwayPrefab: {fileID: 6570533259323017362, guid: 8fdf171a6fbd9e840a64bc1f73fb39f3, type: 3}
+  treePrefabA: {fileID: 3638535412478569348, guid: ef4e8a8189d0e4a4986f6906b334bba3, type: 3}
+  treePrefabB: {fileID: 3421296367449949447, guid: e958d9a97f66c6f41a85d886ac20df2e, type: 3}
+  floatingTextPrefab: {fileID: 0}
+  leafCutVFXPrefab: {fileID: 0}
+  harvestPoofVFXPrefab: {fileID: 0}
+  confettiVFXPrefab: {fileID: 0}
+  waterSplashVFXPrefab: {fileID: 0}

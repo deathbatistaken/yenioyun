@@ -1,0 +1,5 @@
+newmtl M_Spiderman
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.200000 0.200000 0.200000
+map_Kd ../textures/a33b0db2-a24c-4ea5-8c06-db48e4a773d2_baseColor.png

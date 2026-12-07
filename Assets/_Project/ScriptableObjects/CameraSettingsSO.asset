@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d167850d52b1542af3cbc23973d599, type: 3}
+  m_Name: CameraSettingsSO
+  m_EditorClassIdentifier: Assembly-CSharp::GardenArcade.Data.CameraSettingsSO
+  baseDistance: 9.8
+  pitchAngle: 50
+  yawAngle: 0
+  targetHeightOffset: 1.1
+  smoothSpeed: 0.14
+  portraitDistanceMultiplier: 1.22
+  portraitFOV: 46
+  landscapeDistanceMultiplier: 1.05
+  landscapeFOV: 40
+  tabletDistanceMultiplier: 1.05
+  tabletFOV: 42
+  interactionFocusRadius: 5
+  interactionFocusWeight: 0.18
+  enableOcclusionHandling: 0
+  occlusionSphereRadius: 0.25
+  minDistance: 4
+  unlockFocusOffset: {x: 6.5, y: 11.5, z: -6.5}
+  unlockFocusFOV: 48
+  focusTransitionTime: 0.6
+  focusHoldTime: 1.2

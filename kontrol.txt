@@ -1,0 +1,101 @@
+# GÖREV: GardenArcade – Kapsamlı Bug Fix, Denge ve Kalite Geçişi
+
+## Bağlam
+Unity 6 (6000.6.x, DX12) tabanlı, mobil hedefli bahçe/hasat oyunu. Kod GardenArcade namespace'i altında; sahne GameSceneBuilder.cs ile kuruluyor (MainGame sahnesi). Sahne kod ile üretiliyorsa yaptığın her sahne/UI/prefab değişikliğini GameSceneBuilder'a da işle; aksi halde sahne yeniden üretildiğinde değişiklik kaybolur.
+
+## Çalışma Kuralları
+1. Önce ilgili kodu, Animator Controller'ları, prefab'ları ve sahne yapısını oku. Tahminle yama yapma; her bug için KÖK NEDENİ bul ve raporda yaz.
+2. Mevcut oyun akışını, public API'leri ve sahne referanslarını bozma. Kırıcı değişiklik gerekirse kayıtlı oyun verisi (varsa) için geçiş (migration) yaz.
+3. Temiz ve modüler kod: sihirli sayı yok; tüm denge değerleri ScriptableObject veya tek bir config sınıfında; tek sorumluluk ilkesi; yeni sistemler ayrı dosyalarda; update döngülerinde GC allocation yok.
+4. Her bölümden sonra proje derlenmeli, Console'da yeni error/warning kalmamalı.
+5. Belirsiz kalan noktada soru sorma; makul bir varsayım yap ve raporda "Varsayımlar" başlığı altında belirt.
+6. Sıra: 1 → 2 → 4 → 3 → 5 → 6 (3 ve 5 aynı ekonomi modelini paylaşır; önce ekonomi modelini kur, görevler ona bağlansın).
+
+---
+
+## 1) Farm Animasyonu & Ekran/Kamera Buglari
+Sorun: Farm animasyonu sırasında ekran gidip geliyor (flicker/flash/kamera atlaması).
+
+İncelenecekler:
+- Animator Controller: Has Exit Time, transition duration, Interruption Source, Any State geçişleri (kendi kendine yeniden girme döngüsü), her karede SetTrigger/Play çağrılması, yanlış klibe düşen geçişler, layer weight ve Avatar Mask.
+- Root motion kaynaklı pozisyon/kamera sıçraması (Apply Root Motion, Bake Into Pose ayarları).
+- Kamera: takip scriptinin Update/LateUpdate sırası, kamera hedefinin animasyonlu bir kemiğe bağlı olması, FOV/pozisyon lerp'lerinin çakışması, birden fazla kameranın veya Cinemachine brain'in aynı anda aktif olması.
+- UI/ekran: farm sırasında panel/Canvas'ın tekrar tekrar SetActive olması, overlay/fade/post-process volume weight tetikleri, Time.timeScale değişimleri.
+- State çakışmaları: farm, hareket, satış gibi durumların aynı anda aktif olması.
+
+Yapılacaklar:
+- Farm akışını tek bir açık state machine ile yönet: Idle → FarmStart → FarmLoop → FarmEnd → Idle. Aynı anda yalnızca bir state aktif olsun; geçişler tek yerden tetiklensin.
+- Kamera pozisyonunu animasyon kemiklerinden bağımsız, yumuşatılmış bir hedefe (SmoothDamp) bağla.
+Kabul kriteri: 10 dakikalık sürekli farm döngüsünde flicker yok, kamera sıçraması yok, yanlış klip yok. (İstersen geçici bir debug logger ile kamera delta spike'larını ölç, iş bitince kaldır.)
+
+## 2) Geliştirme (Upgrade) Ekranı: Davranış ve UI/UX
+Davranış:
+- Ekranı kendiliğinden açan tüm tetikleyicileri kaldır (OnTriggerEnter/yakınlık, sahne başlangıcı, "para yeterli olunca otomatik aç", Start/OnEnable içindeki Open çağrıları vb.).
+- Tek giriş noktası olsun (örn. UpgradeScreenController.Open()) ve YALNIZCA HUD'daki Upgrade butonuna tıklanınca çağrılsın. Sahnedeki upgrade noktaları ekranı açmaz; yalnızca görsel işaret ve bilgilendirme amaçlıdır.
+- "Yeterli para var" durumu HUD butonunda küçük bir bildirim noktası/pulse ile gösterilsin; ekranı AÇMASIN.
+
+Sahnedeki noktalar ve butonlar:
+- Yüksek kontrast, outline/glow, okunaklı world-space etiket, mesafeye göre ölçek, hafif pulse; mobilde minimum 48dp dokunma alanı.
+
+Yeni tasarım:
+- Üstte bakiye; altında her upgrade için kart: ikon, ad, mevcut seviye / maks seviye, mevcut değer → sonraki değer (+Δ), maliyet, Satın Al butonu.
+- Yetersiz bakiyede buton pasif ve eksik miktar görünsün; maks seviyede "MAX" durumu.
+- Satın alma geri bildirimi (punch scale, renk, kısa ses/partikül).
+- TextMeshPro, K/M/B sayı kısaltma, Safe Area desteği, Canvas Scaler (Scale With Screen Size), dikey/yatay mobil ekranlarda taşma olmadan çalışma, açılış/kapanış animasyonu (unscaled time).
+
+## 3) Karakter Yükseltmeleri: Matematiksel Denge
+Tüm upgrade'ler tek bir UpgradeMath / EconomyConfig üzerinden hesaplansın. Rastgele veya elle girilmiş değer tabloları kalksın. Başlangıç formülleri (katsayıları playtest ile ayarlanabilir şekilde config'e koy):
+
+- Maliyet: Cost(L) = ceil(BaseCost × r^L), r ∈ [1.12, 1.18] (upgrade türüne göre). Yuvarlama: 2–3 anlamlı hane.
+- Kazanç (lineer stat, örn. kapasite): Value(L) = Base + Step × L
+- Kazanç (çarpan stat, örn. toplama/satış hızı): Value(L) = Base × (1 + k × L)
+- Kazanç (sınırlı stat, örn. hareket hızı): Value(L) = Base + Max × (1 − e^(−L/τ)) (üst sınırı olan, azalan getiri)
+- Geri ödeme süresi (payback): Payback(L) = Cost(L) / ΔIncomePerSec(L)
+
+Pacing hedefleri (aktif oynayan oyuncu için bir sonraki upgrade'e kadar geçen süre):
+- Erken (seviye 1–10): ~20–60 sn
+- Orta (seviye 10–25): ~1–3 dk
+- İleri (seviye 25+): ~3–6 dk
+Her seviye atlamada oyuncu somut fark hissetmeli: Δ kazanç her seviyede görünür olmalı (örn. kapasite +1, hız +%4 gibi).
+
+Doğrulama: Editor'da bir test/simülasyon aracı yaz. İlk 50 seviye için tabloyu logla (maliyet, değer, Δ, payback, kümülatif süre) ve şunları assert et: maliyet monoton artıyor, Δ > 0, payback yukarıdaki aralıklarda. Formülleri ve katsayıları XML doc comment olarak kodun başında açıkça yaz. Kayıtlı oyun varsa seviyeler korunsun.
+
+## 4) Müşteri Modelleme, Animasyon ve Bug Kontrolleri
+Sorun: Müşteriler "eli açık" (T-pose/A-pose, kırık poz) geliyor; kasada kalma ve üst üste binme sorunu var.
+
+İncelenecekler:
+- Rig/Avatar: Humanoid avatar eşlemesi, her müşteri prefab'ı için avatar tanımı, Mixamo klip import ayarları (Rig, Loop Time, Loop Pose, Bake Into Pose Root Rotation/Y/XZ).
+- Animator: ilk karede referans poza düşme, eksik/boş idle state, trigger temizlenmemesi, havuzdan (pooling) geri gelen müşterinin Animator'ının sıfırlanmaması (Rebind, state/trigger reset).
+- Hareket: yürüme klip hızı ile gerçek hareket hızı uyumsuzluğu (kayma), root motion çakışması, ayakların zemin hizası, pivot ve ölçek farkları.
+- Durum akışı: Spawn → Yürüme → Kasada Bekleme → Etkileşim → Celebrate → Ayrılma → Despawn. Her geçiş açık olsun; Celebrate bittikten sonra müşteri kasadan ayrılsın ve sıradaki müşteri onunla çakışmasın (kasa slotu/sıra sistemi).
+
+Kabul kriteri: Tüm müşteri prefab varyantları × tüm state'ler için kontrol matrisi çıkar; hiçbirinde T-pose, kayma, takılma veya geçiş hatası kalmasın.
+
+## 5) Görev (Quest/Task) Sistemi
+Ödül ve hedefler ekonomi (bölüm 3) ile aynı kaynağa bağlansın:
+
+- Hedef: Target = max(MinTarget, round(ExpectedItemsPerMin(oyuncu statları) × QuestMinutes × Zorluk)), Zorluk: Kolay 0.6 / Orta 1.0 / Zor 1.5
+- Ödül: Reward = round(Target × AvgUnitValue × RewardMult), RewardMult: Kolay 1.2 / Orta 1.5 / Zor 2.0
+- Ödül tavanı: tek görev ödülü, mevcut en ucuz upgrade maliyetinin yaklaşık %30–100'ü aralığında kalsın (ekonomiyi şişirmesin, upgrade'i anlamsızlaştırmasın).
+- Hedef, görev süresi ve oyuncunun mevcut kapasitesiyle ulaşılabilir olmalı (imkânsız görev üretme).
+
+Mantık buglarını tara ve düzelt: çift sayma (event'e birden fazla abonelik, OnEnable/OnDisable abonelik sızıntısı), sahne yeniden yüklenince ilerlemenin sıfırlanması, ilerlemenin hedefi aşması (clamp), tamamlanıp ödülün iki kez verilmesi veya hiç verilmemesi (claimed flag), tamamlanamayan görev tipleri, kayıt/yükleme tutarsızlığı.
+
+## 6) Sepetteki Çiçekler ve Çevre
+Sepet animasyonu:
+- Sert/mekanik hareketi kaldır. Yeni çiçek eklenince: ease-out-back ile yerleşme, hafif overshoot ve squash/settle.
+- Hafif rüzgar salınımı: sallanma açısı ±2–5°, her çiçeğe farklı faz ofseti, pivot gövdenin alt ucunda.
+- Sepet hareket ederken ikincil hareket: yay/sönümleme ile hafif gecikmeli sallanma.
+- Çiçekler birbirinin içine geçmesin (slot düzeni). Havuzlama kullan, GC allocation olmasın. Projede tween kütüphanesi varsa onu kullan, yoksa hafif bir yardımcı sınıf yaz.
+
+Çevre:
+- Ağaç/bitki/çalı dağılımını doğal ve ölçeklerini doğru yap; zemin çeşitliliği (çim, toprak, patika), çit/taş/küçük dekor, yumuşak ışık ve hafif sis, düşük bütçeli partikül (polen, kelebek, yaprak), çimlerde basit rüzgar sallanması.
+- Performans: GPU instancing, static batching, gerekirse LOD; mobilde Profiler'da batch/draw call ve FPS'te gerileme olmamalı.
+
+---
+
+## Teslim (Çalışma Sonunda Rapor)
+1. Her bölüm için: bulunan kök neden, düzeltme, değişen dosyalar.
+2. Kullanılan tüm formüller ve katsayılar (tablo halinde) ve neden o değerler seçildi.
+3. Varsayımlar ve bilinen kısıtlar.
+4. Benim Unity Editor'da elle yapmam gereken adımlar (varsa) ve test adımları.

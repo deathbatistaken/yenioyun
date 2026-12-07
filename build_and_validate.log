@@ -1,0 +1,615 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 13000)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 20516)
+VBCSCompiler prewarm took 19.90 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.6f1 (d20c9ac777da) revision 13765786'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'tr' Physical Memory: 16309 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-recep" at "2026-10-18T10:03:31.9833481Z"
+Process architecture: x64
+Date: 2026-10-18T10:03:31Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 45236, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_3.22.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              7e10c7008f754a92bd9efb9b7f58d3d2
+  Correlation Id:          75a8171e9ce7142a1716c84d9f558b76
+  External correlation Id: 2173739999414011312
+  Machine Id:              NRhCGD4/SODTbfN6B4uzeN55MMI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-recep" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-recep-notifications" at "2026-10-18T10:03:32.0219482Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968306299617-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+c:\Users\recep\Desktop\yenioyun
+-executeMethod
+GardenArcade.Editor.AutomatedAutomationRunner.RunFullAutomation
+-logFile
+build_and_validate.log
+Successfully changed project path to: c:\Users\recep\Desktop\yenioyun
+C:/Users/recep/Desktop/yenioyun
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [3200]  Target information:
+
+Player connection [3200]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 2495348707 [EditorId] 2495348707 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-BL3M1JP) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [3200]  * "[IP] 192.168.1.61 [Port] 55504 [Flags] 2 [Guid] 2495348707 [EditorId] 2495348707 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-BL3M1JP) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [3200] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [3200] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-15128" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/recep/Desktop/yenioyunUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.6f1 (d20c9ac777da)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/recep/Desktop/yenioyun/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        AMD Radeon RX 6700 XT (ID=0x73df)
+    Vendor:          ATI
+    VRAM:            12243 MB
+    App VRAM Budget: 11475 MB
+    Driver:          32.0.21045.5002
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56128
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003530 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.706 seconds
+Domain Reload Profiling: 1362ms
+	BeginReloadAssembly (185ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (82ms)
+	LoadAllAssembliesAndSetupDomain (364ms)
+		LoadAssemblies (150ms)
+		TypeCache.Refresh (236ms)
+			TypeCache.ScanAssembly (219ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (707ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (130ms)
+			ProcessInitializeOnLoadMethodAttributes (249ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 31 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.40 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ide.rider@e4950c6d131b)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.searcher@4.9.5 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.render-pipelines.universal@9b1eb8be54e0)
+    com.unity.textmeshpro@5.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.textmeshpro@5861d0377263)
+    com.unity.ugui@2.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ugui@0b1771797efc)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.render-pipelines.core@e18bd88df4e3)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.shadergraph@0de771837e0e)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.test-framework@1.8.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.test-framework.performance@54c5bd86aedb)
+[Package Manager] com.unity.textmeshpro is deprecated: This package is no longer supported. TextMeshPro functionalities are now included in the com.unity.ugui package. To continue using them, consider adding it to your project dependencies.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 2.03 ms, found 3 plugins.
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/recep/Desktop/yenioyun
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s906ms
+[638/812    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[804/812    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\WorkerAI.cs(155,114): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Player\WorkerAI.cs(155,43): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\_Project\Scripts\UI\ShopPanelUI.cs(290,99): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\_Project\Scripts\UI\ShopPanelUI.cs(290,42): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\_Project\Scripts\World\ShopWorldInteractable.cs(22,40): warning CS0414: The field 'ShopWorldInteractable.maxInteractDistance' is assigned but its value is never used
+[805/812    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 152 defines and 312 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[806/812    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[807/812    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[808/812    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[809/812    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 150 defines and 359 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[810/812    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[811/812    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.87 seconds), 9 items updated, 812 evaluated
+Assets\Scripts\Player\WorkerAI.cs(155,114): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Player\WorkerAI.cs(155,43): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\_Project\Scripts\UI\ShopPanelUI.cs(290,99): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\_Project\Scripts\UI\ShopPanelUI.cs(290,42): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\_Project\Scripts\World\ShopWorldInteractable.cs(22,40): warning CS0414: The field 'ShopWorldInteractable.maxInteractDistance' is assigned but its value is never used
+AssetDatabase: script compilation time: 2.667175s
+Begin MonoManager ReloadAssembly
+Total cache size 235806316
+Total cache size after purge 235806316, took 00:00:00.4466367
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Automation] OnDomainLoaded triggered.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AutomatedAutomationRunner:OnDomainLoaded () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:22)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+(Filename: Assets/Scripts/Editor/AutomatedAutomationRunner.cs Line: 22)
+
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.968 seconds
+Domain Reload Profiling: 2094ms
+	BeginReloadAssembly (299ms)
+		DisableScriptedObjects (34ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (721ms)
+		LoadAssemblies (433ms)
+		TypeCache.Refresh (141ms)
+			TypeCache.ScanAssembly (130ms)
+		AnalyzeDomain (45ms)
+			BuildScriptInfoCaches (38ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (969ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (114ms)
+			ProcessInitializeOnLoadAttributes (277ms)
+			ProcessInitializeOnLoadMethodAttributes (86ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Starting new worker id: 0 with log in C:/Users/recep/Desktop/yenioyun/Logs/AssetImportWorkerHW0.log
+Refreshing native plugins compatible for Editor in 2.64 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=2849cd58832cb284c8c8103c3782ae90): Total: 5.834 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1543 ms
+		Asset DB Callback time: managed=170 ms, native=180 ms
+		Scripting: domain reloads=1, domain reload time=1207 ms, compile time=2670 ms, other=62 ms
+		Project Asset Count: scripts=1145, non-scripts=3497
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 19.888ms
+	ApplyChangesToAssetFolders: 0.561ms
+	Scan: 73.406ms
+	Collect global state as custom dependencies: 22.995ms
+	OnSourceAssetsModified: 0.722ms
+	CategorizeScriptCompilationAssets: 27.351ms
+	ProcessAssetsWithTransientArtifactChanges: 64.145ms
+	CategorizeAssets: 67.851ms
+	CompileScripts: 2669.510ms
+	ImportOutOfDateAssets: 992.948ms (977.168ms without children)
+		UnloadImportedAssets: 2.132ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.769ms
+		ImportSchedulerStart: 12.832ms
+	PostProcessAllAssets: 326.119ms
+		VCAutoAddAssetPostprocess 154.705ms
+		XRBuildSystem.XRAssetImported 0.861ms
+		MonoPostProcessAllAssets: 169.993ms
+			AssetPostprocessor.OnPostprocessAllAssets 96.216ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 17.741ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 15.688ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 6.575ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.015ms
+			AssetChangedListener.OnPostprocessAllAssets 1.948ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.704ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.539ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.417ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.251ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.861ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.695ms
+			UtilityWindowPostProcessor.OnPostprocessAllAssets 0.642ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.560ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.552ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.379ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.363ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.338ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.333ms
+			PostProcessor.OnPostprocessAllAssets 0.322ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.312ms
+			AssetEvents.OnPostprocessAllAssets 0.301ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.283ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.279ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.204ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.202ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.181ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.174ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.157ms
+			SyncVS.PostprocessSyncProject 0.134ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.132ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.128ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.114ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.086ms
+	PostAssetChangesProfiler: 7.135ms
+	UnloadStreamsBegin: 1.754ms
+	PersistCurrentRevisions: 0.100ms
+	GenerateScriptTypeHashes: 2.039ms
+	GenerateScriptTypeSerializationHashes: 3.919ms
+	Untracked: 1531.568ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 7.803ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-yenioyun
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4722 unused Assets / (8.0 MB). Loaded Objects now: 5761.
+Memory consumption went from 389.0 MB to 381.0 MB.
+Total: 10.697700 ms (FindLiveObjects: 0.455900 ms CreateObjectMapping: 0.320800 ms MarkObjects: 6.399000 ms  DeleteObjects: 3.340700 ms)
+
+<color=cyan><b>[Automation]</b> 0. ADIM: Yeni Asset'ler ve Materyaller işleniyor...</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:65)
+
+(Filename: Assets/Scripts/Editor/AutomatedAutomationRunner.cs Line: 65)
+
+[AssetPipeline] Yeni asset ve materyal işleme süreci başlatıldı...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:23)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:66)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 23)
+
+Asset Pipeline Refresh (id=9ef3d7df6cea1b0408f7a75712f92275): Total: 0.098 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=8af0797bc28635f44ba773b92d151e4b): Total: 0.011 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=fac965e57e3f8934684f0f7521e0120b): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=d55dfbed2dba61d4dbdd8538f6853400): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=0e0fc01b08eedc84fb26895469480bd7): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=766a7fc9177785048bf413b8c0fb2d9b): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[AssetPipeline] Customer_Spiderman.prefab başarıyla oluşturuldu.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:SetupCustomerPrefabs () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:484)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:30)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:66)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 484)
+
+Importing 'GUID: 1b9265e7552e9de408ace934d17d27ef - Path: Assets/_Project/Prefabs/Customer_Peasant.prefab' with importer (PrefabImporter)
+Imported 'GUID: 1b9265e7552e9de408ace934d17d27ef' -> (Import Result ID: '3aea38dc83a679812e9ebe722f707c35') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82967b1ad027f9fe7932804ffd59bea3 DependenciesID=47d33aaa9d87fea19ca1036360d4ce7b StaticDependenciesID=cd4c0ea69228c59de9351664bf3c0b66 
+Refreshing native plugins compatible for Editor in 2.02 ms, found 3 plugins.
+Asset Pipeline Refresh (id=56dd0550958a8f74ebd81222faf25e6a): Total: 0.069 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[AssetPipeline] Customer_Peasant.prefab başarıyla oluşturuldu.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:SetupCustomerPrefabs () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:518)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:30)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:66)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 518)
+
+Importing 'GUID: 60f0375ea2dfc5a41be3fe9f793c07bc - Path: Assets/_Project/Art/Materials/M_GravelRoad.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 60f0375ea2dfc5a41be3fe9f793c07bc' -> (Import Result ID: '3e7dd2dc73a35198949d84a0a8dcf6ef') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=59919aa42f12ed48d0880fa0f6b2d86a DependenciesID=2c2132008d52203d29bbaa2c93ad7639 StaticDependenciesID=54f9545b5474c0ad0d18bff5fd6e6954 
+Importing 'GUID: 8012b7e082c468d4d8e7c99307b1443e - Path: Assets/_Project/Art/Materials/M_Dirt_Tranchee_Champ.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 8012b7e082c468d4d8e7c99307b1443e' -> (Import Result ID: '1e3ce4f79e05421087d9a81b9cd1e1e8') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=44d5d651cfe24f322a8d51fcaf033ee7 DependenciesID=46f533f2a61c2736b9119f825870db64 StaticDependenciesID=e06cdc1060bfa4ba5508c7834e8e9372 
+Importing 'GUID: 214ec6d586c7f1644bd7c453a3d3f7b0 - Path: Assets/_Project/Art/Materials/M_GrassTufts.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 214ec6d586c7f1644bd7c453a3d3f7b0' -> (Import Result ID: '30d82e24bf8a9d2c76facca44fe4a40f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a05409e00d06ec98fcc85b02b0d54295 DependenciesID=8b9aaa901e97e005389816186d2f411a StaticDependenciesID=29f53f962f42e050b37080d93a3dedf3 
+Importing 'GUID: e114e38f4d8554648a7da1e91de8431b - Path: Assets/_Project/Art/Materials/M_FenceWood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e114e38f4d8554648a7da1e91de8431b' -> (Import Result ID: 'c0d93fe8db3f360d12d82b40636f3b65') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6027c858cc49fd968591aadeb40c5d00 DependenciesID=eaaba35527366224c9d549ea36d67e61 StaticDependenciesID=cde82336a96d00b55ad814db0d4e0846 
+Importing 'GUID: f29adcdbd027a6944ad0a63cec4d2212 - Path: Assets/_Project/Art/Materials/M_Peasant_Accessories.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f29adcdbd027a6944ad0a63cec4d2212' -> (Import Result ID: 'bc98c62813256ea24ba245e35d9b0fe5') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6158eaf703f740f082f999362a21f247 DependenciesID=cb6e24f3c0a88d76682b89294650987b StaticDependenciesID=9746ef0109072f1eb80799a165814da9 
+Importing 'GUID: c587ff9af0e03b74ca6a929f3abf32fc - Path: Assets/_Project/Art/Materials/M_HandPaintedPlants.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c587ff9af0e03b74ca6a929f3abf32fc' -> (Import Result ID: '5a3acc02669c6428d7189437be7d80f6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=70649f9cb7c70d6ed7dd5e5f667cae36 DependenciesID=6072086ed923ff1dadf43ffb05d8f563 StaticDependenciesID=beb45b2001b40bc23d702256931a141a 
+Importing 'GUID: 161e8c1e1f95a14409765abac2a23c01 - Path: Assets/_Project/Art/Materials/M_Platano_Leafs.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 161e8c1e1f95a14409765abac2a23c01' -> (Import Result ID: '3d1cb0fe6ded3d00ecd3c850639fbb74') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=20a034a26d6898546e8058d76c8a0d57 DependenciesID=07a4659d80657369ee774fa27a6082ed StaticDependenciesID=7f02fb35e0a1d46dd987a8f1c6802dcb 
+Importing 'GUID: 46ba2559c8fdc084b85ba775dddd838a - Path: Assets/_Project/Art/Materials/M_Spiderman.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 46ba2559c8fdc084b85ba775dddd838a' -> (Import Result ID: '18e97075f2d4ef38b79c3e0450d6b07a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3dab435a4a9c1fd48703329622e5ac4e DependenciesID=e53d8121e51be2f2e76c62869f89cbaf StaticDependenciesID=a9856fda26e2a32c640d8c6bbf1b0a54 
+Importing 'GUID: 18ae28323135f2443a5b962d4ba44369 - Path: Assets/_Project/Art/Materials/M_Platano_Trunk.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 18ae28323135f2443a5b962d4ba44369' -> (Import Result ID: '395e88b858ca95c2259388c305aac6d6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1d893158776a561ccbef2b9ac18f7433 DependenciesID=1aca9b2f8140bd3d8aeaf485556fc591 StaticDependenciesID=b31bcb3d4c0a042a8977d5dd42220aff 
+Importing 'GUID: 1a948860291505d41bb7dc8e7fbbf96a - Path: Assets/_Project/Art/Materials/M_TownKit_Palette.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1a948860291505d41bb7dc8e7fbbf96a' -> (Import Result ID: 'd1546c350e54274b15b18eae8edf9495') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0ed955fad51ffdabaa21677a29c7aeda DependenciesID=d7d017162d3c6396cd974f3a93447715 StaticDependenciesID=54c33fe1e2def5c498cb972185c9317d 
+Importing 'GUID: 5b153d3a9e9952640a1bdedc1a1ccdbd - Path: Assets/_Project/Art/Materials/M_Peasant_1.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 5b153d3a9e9952640a1bdedc1a1ccdbd' -> (Import Result ID: '21d04842d97f23dc8ea2d3a89c12ba1a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9876a29a63dae73f4478526745fe7c19 DependenciesID=62df6cfd64a00a74e961e5eefe7386da StaticDependenciesID=abc93851d59952d3b50ce75299a8ae29 
+Importing 'GUID: db313d90abe52e140a1fd0c6bc0df9f6 - Path: Assets/_Project/Art/Materials/M_Peasant_2.mat' with importer (NativeFormatImporter)
+Imported 'GUID: db313d90abe52e140a1fd0c6bc0df9f6' -> (Import Result ID: '46d06e6ac85d21712d6f82e9ee4946af') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=63ecb62e4a54d39cc7e9e2c43dab31f0 DependenciesID=8bb10c47eccef275f3517fc54642f932 StaticDependenciesID=02f806d6fe99bb9f8994c8f83b160ea9 
+Importing 'GUID: 4e8bcbfbcec7d3b4b97cc7d3b2d1a125 - Path: Assets/_Project/Art/Materials/M_Tool_Spade.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4e8bcbfbcec7d3b4b97cc7d3b2d1a125' -> (Import Result ID: '38e0fc6e9413254fee4b600aa4e9dc3e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6a751a61ce63c3bdaa7b0e2d083aa449 DependenciesID=3b772409252f5d129e7aadaa8d987ab3 StaticDependenciesID=12cdfeaad05a74b87b08d94eff7598e5 
+Importing 'GUID: 6f75a476ee12a914e92f47eedb984e12 - Path: Assets/_Project/Art/Materials/M_Tool_Axe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6f75a476ee12a914e92f47eedb984e12' -> (Import Result ID: '57ffa5d848f8969bcf1f37d10d5fcc04') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=5c8f164d126371a60de6476c9b3ce90f DependenciesID=7bc56902b9bbfa38bb21d7f8279ff071 StaticDependenciesID=a73416976044b492911ed86d2d0c0e07 
+Importing 'GUID: cfcd2d1cf9b7d894083aafebb3bc6e12 - Path: Assets/_Project/Art/Materials/M_Peasant_FarmAcs.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cfcd2d1cf9b7d894083aafebb3bc6e12' -> (Import Result ID: '6dbb209cb2a9dfc069bfa74875d67a46') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f05c3678585339c2b2702ecbd9b750be DependenciesID=4efee91689c631e71e4899a5e7a00a65 StaticDependenciesID=f75e8fd0f811820416ad0499cb028f79 
+Importing 'GUID: 6648023fe67ab804890de8d64f107a38 - Path: Assets/_Project/ScriptableObjects/Tools/tool_spade.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 6648023fe67ab804890de8d64f107a38' -> (Import Result ID: '3d2c14a453ec2a5b1d67bbd2df9914cc') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=8fa3b7f65a9db0fe20186a40e2ab4fb1 DependenciesID=5d0445fa01ada36e3995c2d204efcc28 StaticDependenciesID=5a2464c45295af5a7d0f693e178986fc 
+Importing 'GUID: 1728489b2a4418349879e9af54f92628 - Path: Assets/_Project/ScriptableObjects/Tools/tool_golden_scythe.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1728489b2a4418349879e9af54f92628' -> (Import Result ID: 'ffd220000b12a777a024b939a679af2a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=348eb07d36dc4d9b2f6bfdb39fae0371 DependenciesID=9e296093f0983679693067f6937ebb2a StaticDependenciesID=879df2f30e962550c21d3421da19b4be 
+Importing 'GUID: 99ebdfa68ecf5b4419ac5d99ceca4855 - Path: Assets/_Project/ScriptableObjects/Tools/tool_motor_mower.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 99ebdfa68ecf5b4419ac5d99ceca4855' -> (Import Result ID: '7d3703065f5725220c1c89e88b1585cf') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0a6b893d17a9af12d94fa9581fc7c73f DependenciesID=2d5066fbbbd2378fce79a7556fe20664 StaticDependenciesID=a88017d20828e64e1b36c1388f237a78 
+Importing 'GUID: ac9c6d5a22cb0684d855ed58d50025a1 - Path: Assets/_Project/ScriptableObjects/Tools/tool_axe.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ac9c6d5a22cb0684d855ed58d50025a1' -> (Import Result ID: 'b45f8b5b4f9e3713b05fbaa1576597ce') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ccfa553f695b7149648def3919c0fa58 DependenciesID=cbe16834d38e4754f17271e0b7506a81 StaticDependenciesID=ed1ff3bfdf2de101bb0f475541cb4e52 
+Importing 'GUID: ffcdb7e5952f05c4da001904abc065ba - Path: Assets/_Project/ScriptableObjects/Tools/tool_sickle.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ffcdb7e5952f05c4da001904abc065ba' -> (Import Result ID: '49e25397180b2ac087879c025178c045') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4dd867ffb4f92ab5ed29d1af0f61e9f2 DependenciesID=5a145b089aa516b19b7bc35f5c7a60eb StaticDependenciesID=abdad034e87db9a8b6ab8d9e4ae4040e 
+Refreshing native plugins compatible for Editor in 2.28 ms, found 3 plugins.
+Asset Pipeline Refresh (id=d1cd741aebd6ad04daa528f7bf109d09): Total: 0.129 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=9c22802ad3a0fd948adf156f61abcae5): Total: 0.016 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[AssetPipeline] Tüm materyaller, aletler ve karakterler başarıyla yapılandırıldı.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AssetIntegrationPipeline:ProcessAllAssets () (at Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs:34)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:66)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetIntegrationPipeline.cs Line: 34)
+
+<color=cyan><b>[Automation]</b> 1. ADIM: GameSceneBuilder ile sahne sıfırdan kuruluyor...</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:68)
+
+(Filename: Assets/Scripts/Editor/AutomatedAutomationRunner.cs Line: 68)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1213 unused Assets / (82.5 MB). Loaded Objects now: 5778.
+Memory consumption went from 454.7 MB to 372.2 MB.
+Total: 8.190500 ms (FindLiveObjects: 0.468300 ms CreateObjectMapping: 0.189400 ms MarkObjects: 6.470400 ms  DeleteObjects: 0.856700 ms)
+
+d3d12: upload buffer was too small for the requested resource! Size: 16777216. Requested: 19178976.
+Asset Pipeline Refresh (id=6a8b7a40fa6bde44890fd41e006361b9): Total: 0.013 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=7dcef44172e436f408e2a20eb6db9732): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e424844ee1067a547afbdc708c04ac42): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4a142b75011fc844583bdabc4f867861): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=c39b0868124e63742809fbba36ae91e7): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=19fba5ed1f78fb042b85f45eb5ec573a): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[ToolEquipment] Alet Kuşanıldı: Rustik El Orağı (Radius: 2,2m, Swing: 0,12s)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Player.ToolEquipmentController:EquipTool (GardenArcade.Data.ToolDefinitionSO,bool) (at Assets/_Project/Scripts/Player/ToolEquipmentController.cs:208)
+GardenArcade.Editor.GameSceneBuilder:BuildFullPlayableScene () (at Assets/Scripts/Editor/GameSceneBuilder.cs:651)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:69)
+
+(Filename: Assets/_Project/Scripts/Player/ToolEquipmentController.cs Line: 208)
+
+Importing 'GUID: 60d9182f832b3c04f96ea241f2fc9a62 - Path: Assets/Scenes/MainGame.unity' with importer (DefaultImporter)
+Imported 'GUID: 60d9182f832b3c04f96ea241f2fc9a62' -> (Import Result ID: 'b905ad59a857349732bc75476d5991bb') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=ee3b2c24db25c6968065a774fc589693 DependenciesID=b6e362500a808accba8a2bc52a2d30a4 StaticDependenciesID=320d5d54679710bb308b0720ffb620e9 
+Asset Pipeline Refresh (id=f3353c58ed68db54793d3ed79cb754c4): Total: 0.055 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+<color=green><b>[GardenGame]</b> Modern stilize Low-Poly sahne, URP efektleri ve UI/UX başarıyla kuruldu ve kaydedildi!</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.GameSceneBuilder:BuildFullPlayableScene () (at Assets/Scripts/Editor/GameSceneBuilder.cs:1026)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:69)
+
+(Filename: Assets/Scripts/Editor/GameSceneBuilder.cs Line: 1026)
+
+<color=cyan><b>[Automation]</b> 2. ADIM: İstenen 6 ekran çözünürlüğünde UI ve Kamera yakalanıyor...</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:82)
+
+(Filename: Assets/Scripts/Editor/AutomatedAutomationRunner.cs Line: 82)
+
+Worker ready: AssetImportWorkerHW0 0
+<color=green><b>[Automation]</b> Tüm çözünürlük ve yakın çekim ekran görüntüleri başarıyla /Docs/Screenshots/ içine kaydedildi!</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AutomatedAutomationRunner:CaptureAllRequiredResolutions () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:128)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:83)
+
+(Filename: Assets/Scripts/Editor/AutomatedAutomationRunner.cs Line: 128)
+
+<color=cyan><b>[Automation]</b> 3. ADIM: 20+ Müşteri Kuyruk & Kasa Stres Testi Simülasyonu çalıştırılıyor...</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:85)
+
+(Filename: Assets/Scripts/Editor/AutomatedAutomationRunner.cs Line: 85)
+
+<color=green><b>[Automation]</b> Stres testi tamamlandı ve rapor yazıldı: C:\Users\recep\Desktop\yenioyun\Docs\StressTestReport.md</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AutomatedAutomationRunner:RunStressTestSimulation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:400)
+GardenArcade.Editor.AutomatedAutomationRunner:RunFullAutomation () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:86)
+
+(Filename: Assets/Scripts/Editor/AutomatedAutomationRunner.cs Line: 400)
+
+[Licensing::Client] Successfully resolved entitlement details
+Batchmode quit successfully invoked - shutting down!
+Clearing [LiberationSans SDF - Fallback] dynamic font asset data.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TMPro.EditorEventCallbacks/<>c:<InitializeFontAssetResourceChangeCallBacks>b__0_0 () (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Editor/TMP/TMP_EditorResourceManager.cs:36)
+UnityEditor.EditorApplication:Internal_EditorApplicationQuit ()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@0b1771797efc/Editor/TMP/TMP_EditorResourceManager.cs Line: 36)
+
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '4c4863529adc9ac14970731e8a5da60e') in 0.016 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e27b047e3559935d81d11e8d5dd7411e StaticDependenciesID=a4661aca7a2be7b6d5e28438e344ffeb 
+Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: '632ff03ccef77c9d91eec1e76bcf57f7') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=15c8c079d336d28f621b2cb41a27d1c5 DependenciesID=9e1712e1a89c24953b2e2522391c8636 StaticDependenciesID=f4b9ea77a87a231e44986e0077d3f57a 
+Refreshing native plugins compatible for Editor in 2.11 ms, found 3 plugins.
+Asset Pipeline Refresh (id=6b5c94da2e7fbe34ab30672d821be176): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-recep-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-recep channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

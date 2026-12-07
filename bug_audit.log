@@ -1,0 +1,528 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 39988)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 31424)
+VBCSCompiler prewarm took 22.26 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.6f1 (d20c9ac777da) revision 13765786'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'tr' Physical Memory: 16309 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-recep" at "2026-10-18T12:53:23.6270635Z"
+System  architecture: x64
+Process architecture: x64
+Date: 2026-10-18T12:53:23Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 45236, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_3.22.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              d0298ff0548b422c96b337e91b858917
+  Correlation Id:          75a8171e9ce7142a1716c84d9f558b76
+  External correlation Id: 7571646644464310640
+  Machine Id:              NRhCGD4/SODTbfN6B4uzeN55MMI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-recep" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-recep-notifications" at "2026-10-18T12:53:23.6696871Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968306299617-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+c:\Users\recep\Desktop\yenioyun
+-executeMethod
+GardenArcade.Editor.ComprehensiveBugAuditor.RunEndToEndAudit
+-logFile
+bug_audit.log
+Successfully changed project path to: c:\Users\recep\Desktop\yenioyun
+C:/Users/recep/Desktop/yenioyun
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [25472]  Target information:
+
+Player connection [25472]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 1471856922 [EditorId] 1471856922 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-BL3M1JP) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25472]  * "[IP] 192.168.1.61 [Port] 55504 [Flags] 2 [Guid] 1471856922 [EditorId] 1471856922 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-BL3M1JP) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25472] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25472] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-24756" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/recep/Desktop/yenioyunUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.6f1 (d20c9ac777da)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/recep/Desktop/yenioyun/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        AMD Radeon RX 6700 XT (ID=0x73df)
+    Vendor:          ATI
+    VRAM:            12243 MB
+    App VRAM Budget: 11475 MB
+    Driver:          32.0.21045.5002
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56756
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004024 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.703 seconds
+Domain Reload Profiling: 1339ms
+	BeginReloadAssembly (181ms)
+		CreateAndSetChildDomain (18ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (98ms)
+	LoadAllAssembliesAndSetupDomain (333ms)
+		LoadAssemblies (157ms)
+		TypeCache.Refresh (216ms)
+			TypeCache.ScanAssembly (202ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (703ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (106ms)
+			ProcessInitializeOnLoadAttributes (124ms)
+			ProcessInitializeOnLoadMethodAttributes (247ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 31 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.40 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ide.rider@e4950c6d131b)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.searcher@4.9.5 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.render-pipelines.universal@9b1eb8be54e0)
+    com.unity.textmeshpro@5.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.textmeshpro@5861d0377263)
+    com.unity.ugui@2.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ugui@0b1771797efc)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.render-pipelines.core@e18bd88df4e3)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.shadergraph@0de771837e0e)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.test-framework@1.8.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\recep\Desktop\yenioyun\Library\PackageCache\com.unity.test-framework.performance@54c5bd86aedb)
+[Package Manager] com.unity.textmeshpro is deprecated: This package is no longer supported. TextMeshPro functionalities are now included in the com.unity.ugui package. To continue using them, consider adding it to your project dependencies.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.18 ms, found 3 plugins.
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/recep/Desktop/yenioyun
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s307ms
+[640/812    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.27 seconds), 1 items updated, 812 evaluated
+AssetDatabase: script compilation time: 0.823336s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Automation] OnDomainLoaded triggered.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.AutomatedAutomationRunner:OnDomainLoaded () (at Assets/Scripts/Editor/AutomatedAutomationRunner.cs:23)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+(Filename: Assets/Scripts/Editor/AutomatedAutomationRunner.cs Line: 23)
+
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.978 seconds
+Domain Reload Profiling: 2182ms
+	BeginReloadAssembly (394ms)
+		DisableScriptedObjects (38ms)
+		CreateAndSetChildDomain (159ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (79ms)
+	LoadAllAssembliesAndSetupDomain (702ms)
+		LoadAssemblies (422ms)
+		TypeCache.Refresh (132ms)
+			TypeCache.ScanAssembly (122ms)
+		AnalyzeDomain (45ms)
+			BuildScriptInfoCaches (38ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (979ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (273ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Starting new worker id: 0 with log in C:/Users/recep/Desktop/yenioyun/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=719e3939ac614d64a9855fd56c175946): Total: 3.669 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1431 ms
+		Asset DB Callback time: managed=35 ms, native=18 ms
+		Scripting: domain reloads=1, domain reload time=1288 ms, compile time=826 ms, other=69 ms
+		Project Asset Count: scripts=1145, non-scripts=3499
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 20.790ms
+	ApplyChangesToAssetFolders: 0.608ms
+	Scan: 68.714ms
+	Collect global state as custom dependencies: 26.057ms
+	CategorizeScriptCompilationAssets: 26.291ms
+	ProcessAssetsWithTransientArtifactChanges: 61.083ms
+	CategorizeAssets: 63.329ms
+	CompileScripts: 826.303ms
+	ImportOutOfDateAssets: 1002.798ms (987.166ms without children)
+		UnloadImportedAssets: 1.982ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.927ms
+		ImportSchedulerStart: 12.669ms
+	PostProcessAllAssets: 35.475ms
+		MonoPostProcessAllAssets: 35.367ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 16.172ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.327ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.902ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.993ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.930ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.568ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.380ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.319ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.234ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.217ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.167ms
+			SyncVS.PostprocessSyncProject 0.133ms
+	UnloadStreamsBegin: 1.961ms
+	PersistCurrentRevisions: 0.131ms
+	GenerateScriptTypeHashes: 2.006ms
+	GenerateScriptTypeSerializationHashes: 3.917ms
+	Untracked: 1507.093ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 7.714ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-yenioyun
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4723 unused Assets / (8.0 MB). Loaded Objects now: 5761.
+Memory consumption went from 380.1 MB to 372.1 MB.
+Total: 12.541900 ms (FindLiveObjects: 0.473100 ms CreateObjectMapping: 0.158200 ms MarkObjects: 7.360500 ms  DeleteObjects: 4.324100 ms)
+
+====================================================================
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:24)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 24)
+
+🔍 BAŞTAN SONA PROJE HATA & BUG ANALİZİ BAŞLATILIYOR (END-TO-END AUDIT)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:25)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 25)
+
+====================================================================
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:26)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 26)
+
+Opening scene 'Assets/Scenes/MainGame.unity'
+Unloading 21 Unused Serialized files (Serialized files now loaded: 0)
+d3d12: upload buffer was too small for the requested resource! Size: 16777216. Requested: 19178976.
+Loaded scene 'Assets/Scenes/MainGame.unity'
+	Deserialize:            83.868 ms
+	Integration:            132.190 ms
+	Integration of assets:  13.589 ms
+	Thread Wait Time:       -0.893 ms
+	Total Operation Time:   228.754 ms
+Unloading 17 unused Assets / (70.4 KB). Loaded Objects now: 11441.
+Memory consumption went from 433.8 MB to 433.8 MB.
+Total: 9.743100 ms (FindLiveObjects: 1.527300 ms CreateObjectMapping: 0.738900 ms MarkObjects: 7.160000 ms  DeleteObjects: 0.059900 ms)
+
+[BugAudit] Sahne yüklendi: MainGame
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:37)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 37)
+
+<color=green>[PASS] [Bileşen Bütünlüğü] Toplam 1130 GameObject ve 2846 Component tarandı; sıfır (0) missing script!</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:<RunEndToEndAudit>g__LogPass|1_0 (string,string,GardenArcade.Editor.ComprehensiveBugAuditor/<>c__DisplayClass1_0&) (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:49)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:102)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 49)
+
+<color=green>[PASS] [Materyal/Grafik] Toplam 729 Renderer başarıyla incelendi; 0 pembe shader, tüm materyaller URP ile kusursuz uyumlu.</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:<RunEndToEndAudit>g__LogPass|1_0 (string,string,GardenArcade.Editor.ComprehensiveBugAuditor/<>c__DisplayClass1_0&) (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:49)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:136)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 49)
+
+<color=green>[PASS] [Ekonomi] GameEvents.TriggerMoneyChanged canlı tetiklendi! Bakiye: $0 -> $10</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:<RunEndToEndAudit>g__LogPass|1_0 (string,string,GardenArcade.Editor.ComprehensiveBugAuditor/<>c__DisplayClass1_0&) (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:49)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:157)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 49)
+
+<color=green>[PASS] [Hasat Sistemi] HarvestSystem prosedürel çiftçi animatörü ('Player') ile başarıyla senkronize edildi.</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:<RunEndToEndAudit>g__LogPass|1_0 (string,string,GardenArcade.Editor.ComprehensiveBugAuditor/<>c__DisplayClass1_0&) (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:49)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:182)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 49)
+
+<color=green>[PASS] [Tarlalar & Bitkiler] Sahnede 42 adet hasat edilebilir çiçek bulundu. (Collider korumalı: 42/42)</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:<RunEndToEndAudit>g__LogPass|1_0 (string,string,GardenArcade.Editor.ComprehensiveBugAuditor/<>c__DisplayClass1_0&) (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:49)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:208)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 49)
+
+<color=green>[PASS] [Oyuncu] Oyuncu prefabı tam donanımlı: CharacterController, ItemStacker (Kapasite: 35), ToolEquipmentController (Tanımlı Alet: 5 adet).</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:<RunEndToEndAudit>g__LogPass|1_0 (string,string,GardenArcade.Editor.ComprehensiveBugAuditor/<>c__DisplayClass1_0&) (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:49)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:227)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 49)
+
+<color=green>[PASS] [Kasa & Müşteri] Kasa (CheckoutCounter) ve Müşteri Kuyruk Yöneticisi (CustomerQueueManager) tam bağlı ve çalışır durumda.</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:<RunEndToEndAudit>g__LogPass|1_0 (string,string,GardenArcade.Editor.ComprehensiveBugAuditor/<>c__DisplayClass1_0&) (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:49)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:247)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 49)
+
+<color=green>[PASS] [UI & Mobil] Canvas, ShopPanelUI (Alet & Geliştirme Sekmeleri) ve UIManager başarıyla doğrulandı.</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:<RunEndToEndAudit>g__LogPass|1_0 (string,string,GardenArcade.Editor.ComprehensiveBugAuditor/<>c__DisplayClass1_0&) (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:49)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:263)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 49)
+
+<color=green>[PASS] [Kamera] CameraFollow izometrik takip açısı (50° pitch, -45° yaw) ve çoklu çözünürlük destekli.</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:<RunEndToEndAudit>g__LogPass|1_0 (string,string,GardenArcade.Editor.ComprehensiveBugAuditor/<>c__DisplayClass1_0&) (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:49)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:276)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 49)
+
+[BugAudit] Kapsamlı denetim raporu kaydedildi: C:\Users\recep\Desktop\yenioyun\Docs\BugAuditReport.md
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:347)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 347)
+
+====================================================================
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:349)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 349)
+
+🔍 ANALİZ TAMAMLANDI: 9 PASS, 0 WARN, 0 FAIL
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:350)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 350)
+
+====================================================================
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GardenArcade.Editor.ComprehensiveBugAuditor:RunEndToEndAudit () (at Assets/Scripts/Editor/ComprehensiveBugAuditor.cs:351)
+
+(Filename: Assets/Scripts/Editor/ComprehensiveBugAuditor.cs Line: 351)
+
+[Licensing::Client] Successfully resolved entitlement details
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-recep-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-recep channel disconnected successfully.
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763e2d331bff8844a8698890ce3702f8, type: 3}
+  m_Name: tool_motor_mower
+  m_EditorClassIdentifier: Assembly-CSharp::GardenArcade.Data.ToolDefinitionSO
+  toolId: tool_motor_mower
+  tier: 4
+  orderIndex: 4
+  toolName: "Motorlu Bi\xE7ici"
+  toolDescription: "End\xFCstriyel motorlu d\xF6ner b\u0131\xE7ak sistemi. T\xFCm bah\xE7eyi tek hamlede bi\xE7er."
+  toolIcon: {fileID: 0}
+  unlockCost: 350
+  cutRadius: 4
+  swingSpeed: 0.05
+  harvestPower: 3
+  damageMultiplier: 3
+  bonusCashMultiplier: 2.2
+  modelPrefab: {fileID: 8750887129687278955, guid: 9864171c030ebf648aec9e7de8ad2da9, type: 3}
+  handOffsetPosition: {x: 0.015, y: 0.075, z: 0.01}
+  handOffsetRotation: {x: 170, y: 10, z: -15}
+  handScale: {x: 0.9, y: 0.9, z: 0.9}
+  bladeGlowColor: {r: 1, g: 1, b: 1, a: 1}
+  slashVFXPrefab: {fileID: 0}
+  slashSfx: {fileID: 0}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 763e2d331bff8844a8698890ce3702f8, type: 3}
+  m_Name: tool_axe
+  m_EditorClassIdentifier: Assembly-CSharp::GardenArcade.Data.ToolDefinitionSO
+  toolId: tool_axe
+  tier: 2
+  orderIndex: 2
+  toolName: "Viking Baltas\u0131"
+  toolDescription: "A\u011F\u0131r ve keskin \xE7elik hasat baltas\u0131 (+50% H\u0131z, 2 Kat Hasat G\xFCc\xFC)."
+  toolIcon: {fileID: 0}
+  unlockCost: 90
+  cutRadius: 3
+  swingSpeed: 0.08
+  harvestPower: 2
+  damageMultiplier: 2
+  bonusCashMultiplier: 1.5
+  modelPrefab: {fileID: 78968826389552886, guid: dc519a2495435d04bb50d33066dbdbb6, type: 3}
+  handOffsetPosition: {x: 0.018, y: 0.08, z: 0.012}
+  handOffsetRotation: {x: 175, y: 15, z: -20}
+  handScale: {x: 1, y: 1, z: 1}
+  bladeGlowColor: {r: 1, g: 1, b: 1, a: 1}
+  slashVFXPrefab: {fileID: 0}
+  slashSfx: {fileID: 0}
